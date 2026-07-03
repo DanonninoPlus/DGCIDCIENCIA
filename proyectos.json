@@ -1492,34 +1492,161 @@
     "notas": "Comando Norte-SNDIF. Proyecto de costo menor"
   },
 
-  
     {
     "id": "p1_Japón",
-     "Nombredelproyecto": "Proyecto de Reducción de Riesgos de Desastres Compuestos Asociados a Grandes Terremotos y Tsunamis (SATREPS-Tsunamis)",
+     "Nombredelproyecto": "Proyecto de Investigación Conjunta sobre Reducción del Riesgo de Desastres Compuestos Asociados a Grandes Terremotos y Tsunamis.",
     "Continente": "Asia",
     "Pais": "Japón",
     "Tipo de proyecto": "Bilateral",
-    "Sector": "Reducción de Riesgos de Desastres",
-    "Fechadeinicio": "2024",
-    "Fechadetermino": "2029",
+    "Sector": "Seguridad, Protección Civil",
+    "Fechadeinicio": "nov-2024",
+    "Fechadetermino": "nov-2029",
     "status": "Ejecución",
-    "Objetivo": "Pendiente",
-    "notas": "Pendiente"
+    "Objetivo": "Desarrollada una metodología integral para evaluar el desastre compuesto ocasionado por terremoto y tsunami, en dos ciudades portuarias de importancia comercial como el puerto de Manzanillo en México y el puerto de Acajutla en El Salvador, para proponer medidas de reducción del riesgo de ingeniería, evacuación por tsunami y comunicación del riesgo.",
+    "Estados": ["Guerrero", "Oaxaca"],
+    "notas": "Este proyecto científico-tecnológico tiene un componente de participación trilateral El Salvador-Japón-México;    En abril de 2026 se realizó la segunda campaña oceanográfica frente a las costs de Oaxaca para la instalación de sensores sísmicos en el lecho marino; Dos funcionarios de SEMAR y un investogador de la Facultad de Ingeniería de la UNAM realizaron estancias en Japón  en junio de 2026 par conoer los mecanismos de ractivación inmediata de puertos japoneses en condiciones de afectaciones postsísmicas y de tsunamis."
   },
-
-    {
+  {
     "id": "p2_Japón",
-     "Nombredelproyecto": "Proyecto para el Mejoramiento del Nivel de Servicio de Aguas en la Ciudad de México",
+     "Nombredelproyecto": "Mejoramiento del nivel de servicios de aguas en el marco del Programa de Gestión Integral de Recursos Hídricos de la Ciudad de México.",
     "Continente": "Asia",
     "Pais": "Japón",
     "Tipo de proyecto": "Bilateral",
-    "Sector": "Recursos Hídricos",
+    "Sector": "Desarrollo Urbano, Recursos hídricos",
     "Fechadeinicio": "2025",
-    "Fechadetermino": "2028",
+    "Fechadetermino": "No especificado",
     "status": "Ejecución",
-    "Objetivo": "Pendiente",
-    "notas": "Pendiente"
+    "Objetivo": "Mejorada la calidad de la gestión y los servicio de aguas enmarcado en el Programa de Gestión Integral de Recurso Hídricos de la Ciudad de México.",
+    "Estados": ["Ciudad de México"],
+    "notas": "El proyecto se ejecuta en marco de  cooperación descentralizada entre gobiernos locales de la Prefectura de Nagoya y el Gobierno de la Ciudad de Mexico, vía la Secretaría de  Gestión Integral del Agua de la Ciudad de México (SGIAGUA), la Secretaría de Gestión Integral de Riesgos y Protección Civil (SGIRPC)."
+  },
+  {
+    "id": "p3_Japón",
+     "Nombredelproyecto": "Proyecto  Fortalecimiento de Capacidades de Gestión Integrada de las Cuencas Hidrográficas en la Cuenca del Río Tula",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "Bilateral",
+    "Sector": "Medio Ambiente, Recursos Hídricos",
+    "Fechadeinicio": "oct-2026",
+    "Fechadetermino": "oct-2029",
+    "status": "Planeación",
+    "Objetivo": "Establecido un marco para la implementación de medidas que permitan formular un ciclo del agua saludable y una buena gobernanza en la Cuenca del Río Tula.",
+    "Estados": ["Ciudad de México", "Hidalgo"],
+    "notas": "El 22 de mayo de 2026 se firmó la Minuta del Diseño detallado del proyecto, suscribieron autoridades de SEMARNAT-CONAGUA; JICA y DGPCIDCTEF"
+  },
+  {
+    "id": "p4_Japón",
+     "Nombredelproyecto": "Fortalecimiento de la industria automotriz, incluyendo los vehículos eléctricos, mediante el desarrollo de recursos humanos en el estado de Aguascalientes.",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "Bilateral",
+    "Sector": "Asuntos Económicos, Industria",
+    "Fechadeinicio": "nov-2025",
+    "Fechadetermino": "nov-2027",
+    "status": "Ejecución",
+    "Objetivo": "Fortalecidas las capacidaes de gestión para el fomento de la industria automotríz de los fncionarios de la Secretaría de Desarrollo Económico, Ciencia y Tecnología de Aguascaliente",
+    "Estados": ["Aguascalientes"],
+    "notas": "Once funcionrios del estdo de Aguascalientes realizaron estancias cortas de entrenamiento en Japón a fines de 2025"
+  },
+  {
+    "id": "p5_Japón",
+     "Nombredelproyecto": "Fortalecimiento del Ecosistema de Startup e Innovación en México",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "Bilateral",
+    "Sector": "Asuntos Económicos, Industria",
+    "Fechadeinicio": "oct-2025",
+    "Fechadetermino": "oct-2026",
+    "status": "Ejecución",
+    "Objetivo": "Desarrollados los mecanismos de coordinacion de la estrategia de fomento de startup en México",
+    "Estados": ["Jalisco", "Guanajuato", "Oaxaca"],
+    "notas": "Un experto de largo plazo de la JICA asesora a las áreas responsables del desarrollo empresarial en la SECON"
+  },
+  {
+    "id": "p6_Japón",
+     "Nombredelproyecto": "Asesoría en Procesos de Producción Sustentable de Recursos Pesqueros",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "Bilateral",
+    "Sector": "Agricultura, Recursos Pesqueros",
+    "Fechadeinicio": "may-2026",
+    "Fechadetermino": "may-2028",
+    "status": "Ejecución",
+    "Objetivo": "Desarrolladas las capacidades técnicas de pescadores campechanos para una explotación sustentable y una producción diversificada de productos pesqueros marinos, en el estado de Campeche.",
+    "Estados": ["Campeche"],
+    "notas": "Es ejecutado por la Comisión de Pesca del Estado de Campeche, en el marco del Programa Voluntarios para la Cooperación en Ultramar de JICA"
+  },
+  {
+    "id": "p7_Japón",
+     "Nombredelproyecto": "Asesoría en Mercadotecnia para el Área de Planeación, Evaluación y Control, para el fortalecimiento de capacidades en fomento de la producción y comercialización de artesanías.",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "Bilateral",
+    "Sector": "Asuntos Económicos, Cultura",
+    "Fechadeinicio": "may-2026",
+    "Fechadetermino": "may-2028",
+    "status": "Ejecución",
+    "Objetivo": "Ampliada la estrategia de fomento de la producción y comercialización de artesanías de pequeños artesanos en el estado de Campeche.",
+    "Estados": ["Campeche"],
+    "notas": "Es ejecutado en el Instituto Estatal para el Fomento de las Actividades Artesanales en Campeche (INEFAAC), dentro del Programa Voluntarios para la Cooperación en Ultramar de JICA"
+  },
+    {
+    "id": "p8_Japón",
+     "Nombredelproyecto": "Asesoría Técnológica y Desarrollo de Equipos Académicos en el Área de Electrónica y Control. De la Universidad Aeronáutica de Querétaro (UNAQ)",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "Bilateral",
+    "Sector": "Ciencia Tecnología e Innovación",
+    "Fechadeinicio": "may-2026",
+    "Fechadetermino": "may-2028",
+    "status": "Ejecución",
+    "Objetivo": "Implementados los programas de capacitación en materia de: electrónica de potencia; uso de semiconductores, especialmente en tecnología SiC y GaN; 2. Diseño, simulaci'on y construcción de filtros y drivers",
+    "Estados": ["Querétaro"],
+    "notas": "Es ejecutado por la Universidad Aeronáutica de Querétaro (UNAQ) con la participación del Programa de Voluntarios JICA"
+  },
+      {
+    "id": "p9_Japón",
+     "Nombredelproyecto": "Asistente Técnica Externa en Gestión de la Vinculación Academia-Industria dela CONALEP del Estado de Aguascalientes.",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "Bilateral",
+    "Sector": "Educación",
+    "Fechadeinicio": "may-2026",
+    "Fechadetermino": "may-2028",
+    "status": "Ejecución",
+    "Objetivo": "Ampliadas la  capacidades institucional del CONALEP-A, en materia de competencias técnicas de docentes y estudiantes para la vinculación con el sector productivo en Aguascalientes",
+    "Estados": ["Aguascalientes"],
+    "notas": "Ejecutado en el marco del Programa de Voluntarios de JICA"
+  },
+        {
+    "id": "p10_Japón",
+     "Nombredelproyecto": "Asesoría e investigación en aplicabilidad de tecnologías avanzadas en prótesis micro-eléctricas del Laboratorio de Electrrónica de la Escuela Superior de Ingeniería Mecánica y Eléctrica, plantel Culhuacán del Instituto Politécnico Nacional.",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "Bilateral",
+    "Sector": "Ciencia Tecnología e Innovación",
+    "Fechadeinicio": "may-2026",
+    "Fechadetermino": "may-2028",
+    "status": "Ejecución",
+    "Objetivo": "Innovados los productos programados en materia de aplicabilidad de tecnologías avanzadas en prótesis micro-eléctricas de la Escuela Superior de Ingeniería Mecánica y Eléctrica, plantel Culhuacán del Instituto Politécnico Naciona",
+    "Estados": ["Ciudad de México"],
+    "notas": "Partiicpan dos Voluntarios de JICA en este proyecto de investigacion y desarrollo tecnológico"
+  },
+  {
+    "id": "p11_Japón",
+     "Nombredelproyecto": "Desarrollo comunitario y gestión para la conservación de la calidad de los  recursos hídricos  en el Municipio de Coatepec, Veracruz",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "Bilateral",
+    "Sector": "Medio Ambiente, Agricultura",
+    "Fechadeinicio": "may-2026",
+    "Fechadetermino": "may-2028",
+    "status": "Ejecución",
+    "Objetivo": "Reactivada la participación de mujeres en el desarrollo de proyectos agroproductivos, y ampliada la participación social en la conservación de la calidad del agua en Coatepec, Veracruz.",
+    "Estados": ["Veracruz"],
+    "notas": "Dos voluntarios colaboran con el Municipoo de Coatepec, así como con la Unidad de Capacitación para el Desarrollo Rural, Campus Coatepec"
   }
+
 
 ]
 
