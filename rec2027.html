@@ -1,0 +1,493 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRE — Cooperación Internacional</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#091426',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E293B',
+        'light-on-primary-container': '#D8E3FB',
+        'light-secondary': '#9B4500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCA',
+        'light-on-secondary-container': '#532200',
+        'light-tertiary': '#35260C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FADFB8',
+        'light-on-tertiary-container': '#271902',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9F9',
+        'light-on-background': '#1A1C1C',
+        'light-surface': '#F9F9F9',
+        'light-surface-dim': '#DADADA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3F4',
+        'light-surface-container': '#EEEEEE',
+        'light-surface-container-high': '#E8E8E8',
+        'light-surface-container-highest': '#E2E2E2',
+        'light-on-surface': '#1A1C1C',
+        'light-surface-variant': '#E1E2E9',
+        'light-on-surface-variant': '#45474C',
+        'light-outline': '#75777D',
+        'light-outline-variant': '#C5C6CD',
+        'light-inverse-surface': '#2F3131',
+        'light-inverse-on-surface': '#F0F1F1',
+        'light-inverse-primary': '#BCC7DE',
+        'dark-primary': '#BCC7DE',
+        'dark-on-primary': '#111C2D',
+        'dark-primary-container': '#1E293B',
+        'dark-on-primary-container': '#D8E3FB',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532200',
+        'dark-secondary-container': '#763300',
+        'dark-on-secondary-container': '#FFDBCA',
+        'dark-tertiary': '#DDC39D',
+        'dark-on-tertiary': '#271902',
+        'dark-tertiary-container': '#564427',
+        'dark-on-tertiary-container': '#FFEEDA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121414',
+        'dark-on-background': '#E2E2E2',
+        'dark-surface': '#121414',
+        'dark-surface-dim': '#121414',
+        'dark-surface-bright': '#37393A',
+        'dark-surface-container-lowest': '#0C0F0F',
+        'dark-surface-container-low': '#1A1C1C',
+        'dark-surface-container': '#1E2020',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333535',
+        'dark-on-surface': '#E2E2E2',
+        'dark-surface-variant': '#45474C',
+        'dark-on-surface-variant': '#C5C6CD',
+        'dark-outline': '#8F9097',
+        'dark-outline-variant': '#45474C',
+        'dark-inverse-surface': '#E2E2E2',
+        'dark-inverse-on-surface': '#2F3131',
+        'dark-inverse-primary': '#545F73',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Gelasio"', 'sans-serif'],
+        'headline': ['"Gelasio"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    details > summary::-webkit-details-marker { display: none; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-light-surface flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Institutional Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-page-margin py-gutter-lg">
+      <div class="flex items-center justify-between gap-gutter-sm mb-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-8 h-8 rounded-sm bg-light-primary text-light-on-primary flex items-center justify-center shrink-0" aria-hidden="true">
+            <span class="material-symbols-outlined text-title-md">public</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-body text-label-sm text-light-secondary tracking-wide" data-design-text-token="label-sm">SRE · MÉXICO</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Secretaría de Relaciones Exteriores</span>
+          </div>
+        </div>
+        <span class="font-mono text-mono-sm text-light-on-surface-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs rounded-sm border border-light-outline-variant tabular-nums" data-design-text-token="mono-sm">2025</span>
+      </div>
+
+      <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-light-primary text-balance mb-gutter-xs">Cooperación Internacional</h1>
+      <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Consulta y descarga directa de informes, catálogo de fichas técnicas y agenda prioritaria.</p>
+    </header>
+
+    <!-- Main Expandable Sections -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-md">
+
+      <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-md">
+
+        <!-- SECTION 1: INFORME ANUAL -->
+        <details class="group rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden" open>
+          <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">01</span>
+              <span class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Informe Anual</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs rounded-sm tabular-nums" data-design-text-token="mono-sm">1 PDF</span>
+              <span class="material-symbols-outlined text-light-on-surface-variant transition-transform duration-surface-enter group-open:rotate-180" aria-hidden="true">expand_more</span>
+            </div>
+          </summary>
+
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+            <div class="flex items-start justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">IA-2025 · PDF 4.2 MB</span>
+                <h2 class="font-body text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">Informe Anual de Cooperación Internacional</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Balance anual de resultados, alianzas bilaterales y proyectos ejecutados.</p>
+              </div>
+            </div>
+
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="triggerDownload(&#39;IA-2025&#39;, &#39;Informe Anual de Cooperación Internacional.pdf&#39;)" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+              <span class="font-body text-label-lg" data-design-text-token="label-lg">Descargar Informe Anual</span>
+            </button>
+          </div>
+        </details>
+
+        <!-- SECTION 2: FICHAS DE COOPERACIÓN (81 + 16 ORGANISMOS INTERNACIONALES) -->
+        <details class="group rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden" open>
+          <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">02</span>
+              <span class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Fichas de Cooperación</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span class="font-mono text-mono-sm text-light-on-secondary-container bg-light-secondary-container px-gutter-sm py-gutter-xs rounded-sm tabular-nums" data-design-text-token="mono-sm">81 + 16</span>
+              <span class="material-symbols-outlined text-light-on-surface-variant transition-transform duration-surface-enter group-open:rotate-180" aria-hidden="true">expand_more</span>
+            </div>
+          </summary>
+
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-lg">
+
+            <!-- Catalogo General (81 Fichas) -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-body text-title-sm text-light-primary" data-design-text-token="title-sm">Catálogo general</h2>
+                <span id="catalog-count" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">81 fichas</span>
+              </div>
+
+              <!-- Searchbar -->
+              <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="event.preventDefault();" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-sm border border-light-outline-variant bg-light-surface-container-low focus-within:border-light-primary focus-within:bg-light-surface-container-lowest">
+                <span class="material-symbols-outlined text-light-on-surface-variant text-title-md" aria-hidden="true">search</span>
+                <input id="ficha-search" type="search" aria-label="Buscar entre las 81 fichas de cooperación" placeholder="Buscar por clave (FC-01) o país/tema..." class="w-full border-0 bg-transparent p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+                <button type="button" id="clear-search-btn" hidden onclick="clearSearch()" aria-label="Limpiar búsqueda" class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-lowest text-light-primary border border-light-outline-variant">
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Limpiar</span>
+                </button>
+              </form>
+
+              <!-- Compact Document Rows -->
+              <div id="catalog-list" class="rounded-sm border border-light-outline-variant divide-y divide-light-outline-variant bg-light-surface-container-lowest">
+                <!-- Initial server-rendered fallback rows; hydrated with all 81 fichas by inline script -->
+                <div class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm">
+                  <div class="flex flex-col min-w-0">
+                    <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">FC-01 · PDF 1.2 MB</span>
+                    <span class="font-body text-body-sm text-light-on-surface truncate" data-design-text-token="body-sm">Cooperación Bilateral México – Alemania</span>
+                  </div>
+                  <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Descargar FC-01" class="inline-flex items-center justify-center w-9 h-9 shrink-0 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+                  </button>
+                </div>
+              </div>
+
+              <button id="toggle-all-btn" data-component-id="button-secondary-with-icon" data-component-type="button" data-component-variant="secondary" type="button" onclick="toggleAllFichas()" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
+                <span id="toggle-all-icon" class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">expand_more</span>
+                <span id="toggle-all-label" class="font-body text-label-lg" data-design-text-token="label-lg">Ver las 81 fichas</span>
+              </button>
+            </div>
+
+            <!-- Sub-apartado: Organismos Internacionales (16 Fichas) -->
+            <details data-component-id="accordion-single" data-component-type="accordion" data-component-variant="single" class="group/oi rounded-sm border border-light-outline-variant bg-light-surface-container-low overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-md cursor-pointer list-none hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
+                <div class="flex items-center gap-gutter-sm min-w-0">
+                  <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">account_balance</span>
+                  <span class="font-body text-title-sm text-light-primary" data-design-text-token="title-sm">Organismos Internacionales</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm shrink-0">
+                  <span class="font-mono text-mono-sm text-light-on-secondary-container bg-light-secondary-container px-gutter-sm py-gutter-xs rounded-sm tabular-nums" data-design-text-token="mono-sm">16 fichas</span>
+                  <span class="material-symbols-outlined text-light-on-surface-variant transition-transform duration-surface-enter group-open/oi:rotate-180" aria-hidden="true">expand_more</span>
+                </div>
+              </summary>
+
+              <div class="border-t border-light-outline-variant bg-light-surface-container-lowest">
+                <div id="organismos-list" class="divide-y divide-light-outline-variant">
+                  <!-- Hydrated with all 16 Organismos Internacionales fichas -->
+                </div>
+              </div>
+            </details>
+
+          </div>
+        </details>
+
+        <!-- SECTION 3: ACCIONES PRIORITARIAS -->
+        <details class="group rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+          <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">03</span>
+              <span class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Acciones Prioritarias</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs rounded-sm tabular-nums" data-design-text-token="mono-sm">1 PDF</span>
+              <span class="material-symbols-outlined text-light-on-surface-variant transition-transform duration-surface-enter group-open:rotate-180" aria-hidden="true">expand_more</span>
+            </div>
+          </summary>
+
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">AP-2025 · PDF 2.8 MB</span>
+              <h2 class="font-body text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">Agenda de Acciones Prioritarias</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Líneas estratégicas de ejecución inmediata y metas de cooperación técnica.</p>
+            </div>
+
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="triggerDownload(&#39;AP-2025&#39;, &#39;Acciones Prioritarias SRE.pdf&#39;)" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+              <span class="font-body text-label-lg" data-design-text-token="label-lg">Descargar Acciones Prioritarias</span>
+            </button>
+          </div>
+        </details>
+
+      </div>
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="px-page-margin pt-gutter-lg pb-24 border-t border-light-outline-variant bg-light-surface-container-lowest">
+      <p class="font-body text-body-sm text-light-on-surface-variant text-center" data-design-text-token="body-sm">
+        Secretaría de Relaciones Exteriores · Dirección General de Cooperación
+      </p>
+    </footer>
+
+    <!-- Download Feedback Toast -->
+    <div id="download-toast" role="status" aria-live="polite" hidden class="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-32px)] max-w-sm rounded-sm bg-light-inverse-surface text-light-inverse-on-surface px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-sm border border-light-outline-variant">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <span class="material-symbols-outlined text-light-inverse-primary text-title-md shrink-0" aria-hidden="true">check_circle</span>
+        <span id="toast-message" class="font-body text-body-sm truncate" data-design-text-token="body-sm">Descargando archivo...</span>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const paisesYTemas = [
+      "Alemania · Transición Energética", "Argentina · Agroecología", "Australia · Gestión Hídrica",
+      "Austria · Patrimonio Cultural", "Bélgica · Logística Portuaria", "Belice · Conectividad Fronteriza",
+      "Bolivia · Biodiversidad Andina", "Brasil · Salud Pública", "Canadá · Movilidad Laboral",
+      "Chile · Minería Sostenible", "China · Innovación Agrícola", "Colombia · Seguridad Alimentaria",
+      "Corea del Sur · Gobierno Digital", "Costa Rica · Turismo Sostenible", "Cuba · Biotecnología Médica",
+      "Dinamarca · Eficiencia Energética", "Ecuador · Gestión de Riesgos", "Egipto · Conservación Arqueológica",
+      "El Salvador · Sembrando Vida", "Emiratos Árabes · Energía Solar", "España · Cooperación Triangular",
+      "Estados Unidos · Frontera Próspera", "Etiopía · Resiliencia Climática", "Filipinas · Prevención de Desastres",
+      "Finlandia · Educación Técnica", "Francia · Cambio Climático", "Ghana · Desarrollo Rural",
+      "Grecia · Cultura y Museos", "Guatemala · Desarrollo Fronterizo", "Honduras · Jóvenes Construyendo",
+      "India · Farmacología y Salud", "Indonesia · Economía Azul", "Irlanda · Tecnología Educativa",
+      "Israel · Riego Tecnificado", "Italia · Restauración Histórica", "Jamaica · Gestión Costera",
+      "Japón · Prevención Sísmica", "Jordania · Recursos Hídricos", "Kenia · Conservación de Fauna",
+      "Líbano · Asistencia Humanitaria", "Luxemburgo · Finanzas Verdes", "Malasia · Semiconductores",
+      "Marruecos · Agricultura Árida", "Nicaragua · Alfabetización Rural", "Nigeria · Salud Materna",
+      "Noruega · Protección Forestal", "Nueva Zelanda · Ganadería Limpia", "Países Bajos · Manejo de Cuencas",
+      "Panamá · Logística Regional", "Paraguay · Ganadería Sostenible", "Perú · Gastronomía y Cultura",
+      "Polonia · Industria Aeroespacial", "Portugal · Energías Marinas", "Reino Unido · Infraestructura Verde",
+      "República Checa · Metrología", "Rep. Dominicana · Sargazo y Costas", "Rumania · Ciberseguridad",
+      "Senegal · Cooperación Sur-Sur", "Serbia · Intercambio Académico", "Singapur · Puertos Inteligentes",
+      "Sudáfrica · Derechos Humanos", "Suecia · Igualdad de Género", "Suiza · Formación Dual",
+      "Tailandia · Pesca Sostenible", "Trinidad y Tobago · Energía", "Turquía · Ayuda Humanitaria",
+      "Ucrania · Reconstrucción Civil", "Uruguay · Trazabilidad Ganadera", "Vietnam · Cultivo de Arroz",
+      "Caribe · Resiliencia Insular", "Centroamérica · Integración Eléctrica", "Alianza del Pacífico · Pymes",
+      "CELAC · Autosuficiencia Sanitaria", "Mesoamérica · Corredor Biológico", "Iberoamérica · Cultura Viva",
+      "África Subsahariana · Becas", "Asia-Pacífico · Comercio Digital", "Europa Central · Ciencia Abierta",
+      "Cono Sur · Red Hidrometeorológica", "Norteamérica · Cadenas de Valor", "Multirregional · Acción Climática"
+    ];
+
+    const allFichas = paisesYTemas.map((titulo, idx) => {
+      const num = String(idx + 1).padStart(2, '0');
+      const size = (0.8 + ((idx * 7) % 19) * 0.1).toFixed(1);
+      return { code: `FC-${num}`, title: titulo, size: `${size} MB` };
+    });
+
+    const organismosFichas = [
+      { code: "OI-01", title: "PNUD — Desarrollo Sostenible y Resiliencia", size: "1.8 MB" },
+      { code: "OI-02", title: "UNESCO — Patrimonio Mundial y Educación", size: "1.4 MB" },
+      { code: "OI-03", title: "CEPAL — Estadísticas e Igualdad Regional", size: "2.1 MB" },
+      { code: "OI-04", title: "OEA — Fortalecimiento Democrático", size: "1.1 MB" },
+      { code: "OI-05", title: "FAO — Seguridad Alimentaria y Suelos", size: "1.6 MB" },
+      { code: "OI-06", title: "OPS / OMS — Vigilancia Epidemiológica", size: "1.9 MB" },
+      { code: "OI-07", title: "UNICEF — Protección Integral de la Niñez", size: "1.3 MB" },
+      { code: "OI-08", title: "ACNUR — Integración y Refugio", size: "1.5 MB" },
+      { code: "OI-09", title: "OIM — Movilidad Humana Ordenada", size: "1.2 MB" },
+      { code: "OI-10", title: "ONU Mujeres — Política Exterior Feminista", size: "1.7 MB" },
+      { code: "OI-11", title: "PNUMA — Biodiversidad y Acción Climática", size: "2.0 MB" },
+      { code: "OI-12", title: "OIT — Trabajo Decente y Cadenas Globales", size: "1.0 MB" },
+      { code: "OI-13", title: "BID — Infraestructura Sostenible", size: "2.3 MB" },
+      { code: "OI-14", title: "CAF — Financiamiento Verde Subnacional", size: "1.4 MB" },
+      { code: "OI-15", title: "SEGIB — Cooperación Iberoamericana", size: "1.2 MB" },
+      { code: "OI-16", title: "OCDE — Gobernanza y Políticas Públicas", size: "1.6 MB" }
+    ];
+
+    let showAll = false;
+    let searchQuery = "";
+    let toastTimer = null;
+
+    function createRowHTML(item) {
+      return `
+        <div class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <div class="flex flex-col min-w-0">
+            <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">${item.code} · PDF ${item.size}</span>
+            <span class="font-body text-body-sm text-light-on-surface truncate" data-design-text-token="body-sm">${item.title}</span>
+          </div>
+          <button
+            data-component-id="button-icon"
+            data-component-type="button"
+            data-component-variant="icon"
+            type="button"
+            onclick="triggerDownload('${item.code}', '${item.title.replace(/'/g, "\\'")}.pdf')"
+            aria-label="Descargar ${item.code}"
+            class="inline-flex items-center justify-center w-9 h-9 shrink-0 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change"
+          >
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+          </button>
+        </div>
+      `;
+    }
+
+    function renderCatalog() {
+      const container = document.getElementById('catalog-list');
+      const countEl = document.getElementById('catalog-count');
+      const toggleBtn = document.getElementById('toggle-all-btn');
+      const toggleLabel = document.getElementById('toggle-all-label');
+      const toggleIcon = document.getElementById('toggle-all-icon');
+      const clearBtn = document.getElementById('clear-search-btn');
+
+      const q = searchQuery.trim().toLowerCase();
+      clearBtn.hidden = q.length === 0;
+
+      const filtered = q
+        ? allFichas.filter(f => f.code.toLowerCase().includes(q) || f.title.toLowerCase().includes(q))
+        : allFichas;
+
+      countEl.textContent = q ? `${filtered.length} de 81 fichas` : '81 fichas';
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="px-gutter-md py-gutter-lg text-center">
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">No se encontraron fichas para "${searchQuery}".</p>
+          </div>
+        `;
+        toggleBtn.hidden = true;
+        return;
+      }
+
+      const visibleItems = (q || showAll) ? filtered : filtered.slice(0, 6);
+      container.innerHTML = visibleItems.map(createRowHTML).join('');
+
+      if (q || filtered.length <= 6) {
+        toggleBtn.hidden = true;
+      } else {
+        toggleBtn.hidden = false;
+        toggleLabel.textContent = showAll ? 'Mostrar menos fichas' : 'Ver las 81 fichas';
+        toggleIcon.textContent = showAll ? 'expand_less' : 'expand_more';
+      }
+    }
+
+    function renderOrganismos() {
+      const container = document.getElementById('organismos-list');
+      container.innerHTML = organismosFichas.map(createRowHTML).join('');
+    }
+
+    function toggleAllFichas() {
+      showAll = !showAll;
+      renderCatalog();
+    }
+
+    function clearSearch() {
+      const input = document.getElementById('ficha-search');
+      input.value = '';
+      searchQuery = '';
+      renderCatalog();
+    }
+
+    function triggerDownload(code, filename) {
+      const toast = document.getElementById('download-toast');
+      const msg = document.getElementById('toast-message');
+      msg.textContent = `Descargando ${code} — ${filename}`;
+      toast.hidden = false;
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.hidden = true;
+      }, 2800);
+    }
+
+    document.getElementById('ficha-search').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderCatalog();
+    });
+
+    renderCatalog();
+    renderOrganismos();
+  </script>
+
+
+</body></html>
