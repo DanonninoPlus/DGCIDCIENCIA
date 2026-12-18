@@ -1,1653 +1,925 @@
 [
-  
-    {
+  {
+    "id": "p1_EUA",
+    "Nombredelproyecto": "Mejoramiento de la infraestructura educativa de escuelas primarias y secundarias en zonas rurales del sur-sureste de México",
+    "Continente": "América del Norte",
+    "Pais": "Estados Unidos",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Educación",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Construir y rehabilitar la infraestructura educativa en comunidades rurales y marginadas del sur-sureste del país. Dotar a los centros escolares de mobiliario y equipo de calidad para mejorar el ambiente del proceso enseñanza/aprendizaje y elevar la calidad del servicio educativo.",
+    "Estados": ["N/A"],
+    "notas": "$1,231,294 USD"
+  },
+  {
+    "id": "p2_EUA",
+    "Nombredelproyecto": "Fortalecimiento de los programas y acciones de atención a personas con discapacidad del SNDIF",
+    "Continente": "América del Norte",
+    "Pais": "Estados Unidos",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Salud",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Provisión de sillas de ruedas y camas hospitalarias, dirigido específicamente al fortalecimiento de la atención a personas con discapacidad.",
+    "Estados": ["N/A"],
+    "notas": "$410,000 MXN"
+  },
+  {
+    "id": "p3_EUA",
+    "Nombredelproyecto": "Fortalecimiento de campañas móviles de salud para la detección oportuna de cáncer y otras enfermedades en localidades de difícil acceso del municipio de Teapa, Tabasco",
+    "Continente": "América del Norte",
+    "Pais": "Estados Unidos",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Salud",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Provisión de ecógrafos portátiles para el fortalecimiento de campañas móviles de salud, con el objetivo de integrar servicios de detección temprana de enfermedades como cáncer cervicouterino, cáncer de mama, infecciones y otros padecimientos prevenibles o tratables mediante diagnóstico oportuno y atención primaria adecuada.",
+    "Estados": ["N/A"],
+    "notas": "$478,002 MXN"
+  },
+  {
+    "id": "p4_EUA",
+    "Nombredelproyecto": "Fortalecimiento de los programas y acciones del SNDIF para la atención de personas en situación de emergencia por bajas temperaturas durante la temporada de frío",
+    "Continente": "América del Norte",
+    "Pais": "Estados Unidos",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Salud",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Provisión de insumos básicos (colchonetas y cobijas) para albergues temporales y hogares.",
+    "Estados": ["N/A"],
+    "notas": "$495,726 MXN"
+  },
+  {
+    "id": "p5_EUA",
+    "Nombredelproyecto": "Fortalecimiento de los programas y acciones del SNDIF para la atención de personas en situación de emergencia por huracanes y fenómenos meteorológicos extremos",
+    "Continente": "América del Norte",
+    "Pais": "Estados Unidos",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Salud",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Provisión de insumos para refugios (colchonetas, sábanas), herramientas para brigadas de rescate y equipo de protección personal para la atención de comunidades afectadas.",
+    "Estados": ["N/A"],
+    "notas": "$509,228 MXN"
+  },
+  {
+    "id": "p1_Japon",
+    "Nombredelproyecto": "Investigación Conjunta sobre Reducción del Riesgo de Desastres Compuestos Asociados a Grandes Terremotos y Tsunamis",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Protección Civil y Prevención de Desastres",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Desarrollada una metodología integral para evaluar el desastre compuesto ocasionado por terremoto y tsunami, en dos ciudades portuarias de importancia comercial como el puerto de Manzanillo en México y el puerto de Acajutla en El Salvador, para proponer medidas de reducción del riesgo de ingeniería, evacuación por tsunami y comunicación del riesgo.",
+    "Estados": ["N/A"],
+    "notas": "$2,455,000 USD"
+  },
+  {
+    "id": "p2_Japon",
+    "Nombredelproyecto": "Proyecto para el Mejoramiento del nivel de servicio de Aguas en el marco del programa de Gestión Integral de Recurso Hídricos de la Ciudad de México",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Medio Ambiente",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Mejoramiento de la calidad de la gestión y los servicio de aguas enmarcado en el Programa de Gestión Integral de Recurso Hídricos de la Ciudad de México.",
+    "Estados": ["N/A"],
+    "notas": "N/A"
+  },
+  {
+    "id": "p3_Japon",
+    "Nombredelproyecto": "Fortalecimiento de la Gobernanza  en materia de Reduccion de Riesgos (RRD)",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Seguridad Pública y Protección Civil",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Fortalecido el sistema de gobernanza entre actores públicos, sociales y privados en materia de reducción de riesgos ante la ocurrencia de desastres.",
+    "Estados": ["N/A"],
+    "notas": "N/A"
+  },
+  {
+    "id": "p4_Japon",
+    "Nombredelproyecto": "Fortalecimiento de Capacidades de Gestión Integrada de las Cuencas Hidrográficas en la Cuenca del Río Tula",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Medio Ambiente",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Proyecto en situación de aprobación en el marco del Año Fiscal Japonés 2026 (JFY-2026).",
+    "Estados": ["N/A"],
+    "notas": "N/A"
+  },
+  {
+    "id": "p5_Japon",
+    "Nombredelproyecto": "Fortalecimiento de la industria automotriz, incluyendo los vehículos eléctricos, mediante el desarrollo de recursos humanos en el estado de Aguascalientes",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Económico y desarrollo industrial",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Actualizar el conocimiento de los recursos humanos de la SEDECYT en materia de desarrollo tecnológico e innovación de la industria automotríz japonesa con expectativas de identificar mejorasen  la política pública estatal vinculada a la industria manufacturera.",
+    "Estados": ["N/A"],
+    "notas": "N/A"
+  },
+  {
+    "id": "p6_Japon",
+    "Nombredelproyecto": "Fortalecimiento del Ecosistema de Startup e Innovación en México",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Economía",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Asesoria para el fortalecimiento de la poítica pública y los programas del gobierno federal mexicano para fomentar el ecosistema emprendedor, la innovación y el desarrollo económicos.",
+    "Estados": ["N/A"],
+    "notas": "N/A"
+  },{
+    "id": "p7_Japon",
+    "Nombredelproyecto": "Asesoría en Procesos de Producción Sustentable de Recursos Pesqueros en el Estado de Campeche",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Agricultura y Desarrollo Rural",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Desarrolladas las capacidades técnicas de pescadores campechanos para una explotación sustentable y una producción diversificada de productos pesqueros marinos, en el estado de Campeche.",
+    "Estados": ["N/A"],
+    "notas": "N/A"
+  },{
+    "id": "p8_Japon",
+    "Nombredelproyecto": "Asesoría en Mercadotecnia para el Área de Planeación, Evaluación y Control, para el fortalecimiento de capacidades en fomento de la producción y comercialización de artesanías en Campeche",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Economía",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Fortalecidas las capacidades en fomento de la producción y comercialización de artesanías de pequeños artesanos en el estado de Campeche.",
+    "Estados": ["N/A"],
+    "notas": "N/A"
+  },{
+    "id": "p9_Japon",
+    "Nombredelproyecto": "Asesoría Técnológica y Desarrollo de Equipos Académicos en el Área de Electrónica y Control. De la Universidad Aeronáutica de Querétaro (UNAQ)",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Ciencia, Humanidades, Tecnología e Innovación",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Implementados los programas de capacitación en materia de: electrónica de potencia; uso de semiconductores, especialmente en tecnología SiC y GaN.",
+    "Estados": ["N/A"],
+    "notas": "N/A"
+  },{
+    "id": "p10_Japon",
+    "Nombredelproyecto": " Asistencia Técnica Externa en Gestión de la Vinculación Academia-Industria del CONALEP del Estado de Aguascalientes",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Educación",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Fortalecidas las capacidades institucionales para el desarrollo de competencias técnica de docentes y estudiantes para la vinculación con el sector productivo en Aguascalientes.",
+    "Estados": ["N/A"],
+    "notas": "N/A"
+  },{
+    "id": "p11_Japon",
+    "Nombredelproyecto": "Asesoría e investigación en aplicabilidad de tecnologías avanzadas en prótesis micro-eléctricas del Laboratorio de Electrrónica de la Escuela Superior de Ingeniería Mecánica y Eléctrica, plantel Culhuacán del Instituto Politécnico Nacional",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Ciencia, Humanidades, Tecnología e Innovación",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Fortalecidos los programas de investigación en materia de aplicabilidad de tecnologías avanzadas en prótesis micro-eléctricas de la Escuela Superior de Ingeniería Mecánica y Eléctrica, plantel Culhuacán del Instituto Politécnico Nacional.",
+    "Estados": ["N/A"],
+    "notas": "N/A"
+  },{
+    "id": "p12_Japon",
+    "Nombredelproyecto": "Asesoría especializada sobre movilidad humana internacional en México",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Economía",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Colaborar con la Organización Internacional para las Migraciones, en la identificación de políticas públicas en México diseñadas para fortalecer la integración de refugiados con la industria automotriz japonesa en México.",
+    "Estados": ["N/A"],
+    "notas": "N/A"
+  },{
+    "id": "p13_Japon",
+    "Nombredelproyecto": "Asistencia técnica en el monitoreo de actividades de investigacion de los Grupos de Trabajo I-II-II en el marco del Proyecto SATREPS Grandes Sismos y Tsunamis en México y el Salvador",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Seguridad Pública y Protección Civil",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Asistir técnicamente en términos de eficiencia y eficacia en la implementación de las actividades programadas en cada una de las tres líneas estratégicas que confornan el proyecto SATREPS sobre grandes Sismos y Tsunamis Compuestos que de ejecuta en El Salvador y México.",
+    "Estados": ["N/A"],
+    "notas": "N/A"
+  },{
+    "id": "p14_Japon",
+    "Nombredelproyecto": "Asistiencia  técnica a la Secretaría de Desarrollo Económico, Ciencia y Tecnología de Aguascalientes en el fortalecimiento de cpacidades para proveedores",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Educación",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Asistir técnicamente en el fortalecimiento de capacidades institucionales para el desarrollo de competencias técnicas y docentes de docentes y estudiantes para la vinculación con el sector productivo en Aguascalientes.",
+    "Estados": ["N/A"],
+    "notas": "N/A"
+  },{
+    "id": "p15_Japon",
+    "Nombredelproyecto": "Asesoría técnica a la  Universidad de San Juan del Río, Querétaro en materia de mejora del sistema educativo del Nivel Técnico Superior Universitario en Industria Automotríz",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Educación",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Asistir técnicamente a la Direccion de la División de Ingenierías de la USJR-Qro., para el fortalecimiento de la Carrera en Técnico Superior Universitario en Industria automotriz, así como Apoyar en el mejoramiento del Laboratorio Automotríz de la Universidad",
+    "Estados": ["N/A"],
+    "notas": "N/A"
+  },{
+    "id": "p16_Japon",
+    "Nombredelproyecto": "Asesorar técnicamente a la Secretaría de Desarrollo Agropecuario, Rural y Pesca de Quintana Roo en la implementación de la Metodología SHEP",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Agricultura y Desarrollo Rural",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Asesorar técnicamente a la Secretaría de Desarrollo Agropecuario, Rural y Pesca de Quintana Roo en la implementación de la Metodología SHEP para el fomento de la comercialización directa de productos agropecuarios en la entidad.",
+    "Estados": ["N/A"],
+    "notas": "N/A"
+  },{
+    "id": "p17_Japon",
+    "Nombredelproyecto": "EDICION 53 PROGRAMA NICHIBOKU",
+    "Continente": "Asia",
+    "Pais": "Japón",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Ciencia, Humanidades, Tecnología e Innovación",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Auspiciar la participación de 16 (dieciséis) profesionistas japoneses para que realicen una estancia corta en México (hasta por diez días) en instituciones mexicanas, para conocer el estado del arte en los campos de: desarrollo agrícola; reducción del riesgo ante desastres; proteccion de áreas naturales, así como en tecnologías para la conservación del patrimonio cultural.",
+    "Estados": ["N/A"],
+    "notas": "N/A"
+  },
+  {
+    "id": "p1_AP",
+    "Nombredelproyecto": "Participación en los mercados de contratación pública de los países de la Alianza del Pacífico",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Alianza del Pacífico",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Comercio e industria",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Acompañamiento técnico a empresas con potencial de participación en los mercados de contratación pública en los países de la AP.",
+    "Estados": ["N/A"],
+    "notas": "$120,000 USD"
+  },
+  {
+    "id": "p2_AP",
+    "Nombredelproyecto": "Fortalecimiento de competencias didácticas digitales de los docentes y directivos de la Educación Básica",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Alianza del Pacífico",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Educación",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Compartir las buena prácticas e intercambio de experiencias exitosas en Chile, Colombia México y Perú enfocada a los docentes y directivos de eduación básica.",
+    "Estados": ["N/A"],
+    "notas": "$58,500 USD"
+  },
+  {
+    "id": "p3_AP",
+    "Nombredelproyecto": "Directrices de la OCDE para Empresas Multinacionales en los países de la Alianza del Pacífico.",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Alianza del Pacífico",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Medio ambiente y Desarrollo Social",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Experiencias y mejores prácticas e Implementación de las Líneas estratégicas de la OCDE en materia ambiental y derechos humanos.",
+    "Estados": ["N/A"],
+    "notas": "$120,000 USD"
+  },{
+    "id": "p4_AP",
+    "Nombredelproyecto": "Estudio sobre los efectos de la Pandemia por COVID-19",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Alianza del Pacífico",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Desarrollo Social",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Conocer el impacto de la pandemia en el crecimiento económico, las brechas de género, y en la pobreza multidimensional en los países miembros de la Alianza del Pacífico.",
+    "Estados": ["N/A"],
+    "notas": "$60,000 USD"
+  },{
+    "id": "p5_AP",
+    "Nombredelproyecto": "Mejora la calidad regulatoria de los países miembros de la Alianza del Pacífico",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Alianza del Pacífico",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Gobernabilidad",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Fortalecimiento de las capacidades de las entidades nacionales en calidad regulatoria de los países miembros de la Alianza del Pacífico.",
+    "Estados": ["N/A"],
+    "notas": "$122,600 USD"
+  },{
+    "id": "p6_AP",
+    "Nombredelproyecto": "Participación de mujeres rurales e indígenas en mercados internacionales",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Alianza del Pacífico",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Género",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Elaboración de un manual para facilitar la participación de mujeres rurales e indígenas de los cuatro países de la AP en mercados internacionales.",
+    "Estados": ["N/A"],
+    "notas": "$70,000 USD"
+  },{
+    "id": "p7_AP",
+    "Nombredelproyecto": "Fortalecimiento de las prácticas de pesca y acuicultura artesanal de la Alianza del Pacífico",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Alianza del Pacífico",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Agropecuario, Comercio e industria y Género",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Potenciar la comercialización de productos de la pesca y acuicultura artesanal, con énfasis en el empoderamiento económico de la mujer.",
+    "Estados": ["N/A"],
+    "notas": "$120,000 USD"
+  },{
+    "id": "p8_AP",
+    "Nombredelproyecto": "Voluntariado Juvenil AP 2025",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Alianza del Pacífico",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Desarrollo Social",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Promover acciones de integración de las juventudes, enfocadas a la reconstrucción del tejido social de comunidades y poblaciones principalmente rurales de los cuatro países de la AP.",
+    "Estados": ["N/A"],
+    "notas": "$330,000 USD"
+  },
+  {
     "id": "p1_Chile",
-    "Nombredelproyecto": "Restauración y Conservación del Mural Tupahue.",
+    "Nombredelproyecto": "Valorización de los ecosistemas estuarinos de Chile y México a través de infraestructura habilitante y recursos educativos: una vía para el desarrollo local sostenible",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Chile",
     "Tipo de proyecto": "En ejecución",
-    "Sector": "Recreación, Cultura, Patrimonio Histórico",
-    "Fechadeinicio": "2018",
-    "Fechadetermino": "2026",
+    "Sector": "Medio Ambiente",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
-    "Objetivo": "Restaurar integralmente una obra patrimonio histórico cultural chileno de origen mexicano. Una aportación del arquitecto y muralista Juan O´Gorman.",
+    "Objetivo": "Contribuir a la valorización de los ecosistemas estuarinos de la macrozona sur de Chile y la región del Delta del río Colorado de Baja California, México, para avanzar en el desarrollo local sostenible, y en la resiliencia al cambio climático de las comunidades costeras que lo habitan.",
     "Estados": ["N/A"],
-    "notas": "México: Instituto Nacional de Bellas Artes y Literatura (INBAL) - Chile: Parque Metropolitano de Santiago"
+    "notas": "$319,020 USD"
   },
-
   {
     "id": "p2_Chile",
-    "Nombredelproyecto": "Estrategia para promover e incentivar la compra y consumo de frutas y verduras en población vulnerable de Chile y México: Estudio piloto",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "En ejecución",
-    "Sector": "Salud, Protección social, Salud",
-    "Fechadeinicio": "2024",
-    "Fechadetermino": "2026",
-    "status": "Finalizado",
-    "Objetivo": "Contribuir a mejorar la calidad de la dieta de los hogares en situación de vulnerabilidad, a través del conocimiento, actitudes, compra y consumo de frutas y verduras en hogares en situación de vulnerabilidad incrementado",
-    "Estados": ["Morelos"],
-    "notas": "México: Instituto Nacional de Salud Pública de México - Chile: Programa Elige Vivir Sano del Ministerio de Desarrollo Social y Familia de Chile" 
-  },
-
-  {
-    "id": "p3_Chile",
-    "Nombredelproyecto": "Valorización de los ecosistemas estuarinos de Chile y México a través de infraestructura habilitante y recursos educativos: una vía para el desarrollo local sostenible y resiliente al cambio climático.",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "En ejecución",
-    "Sector": "Protección Ambiental",
-    "Fechadeinicio": "2024",
-    "Fechadetermino": "2026",
-    "status": "Finalizado",
-    "Objetivo": "Contribuir a la valorización de los ecosistemas estuarinos de la macrozona sur de Chile y la región del Delta del río Colorado de Baja California, México, para avanzar en el desarrollo local sostenible, y en la resiliencia al cambio climático de las comunidades costeras que lo habitan",
-    "Estados": ["Baja California"],
-    "notas": "Chile: Ministerio del Medio Ambiente y Secretaría Regional Ministerial del Medio Ambiente Región La Araucanía - México: Secretaría de Medio Ambiente y Desarrollo  Sustentable  de Baja California"
-  },
-
-  {
-    "id": "p4_Chile",
-    "Nombredelproyecto": "Impulso de los derechos y participación de las mujeres, con especial énfasis en una perspectiva feminista de la cooperación",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "En ejecución",
-    "Sector": "Protección social, Género, Política de Gobierno,Feminista",
-    "Fechadeinicio": "2023",
-    "Fechadetermino": "2025",
-    "status": "Ejecución",
-    "Objetivo": "Impulsar los derechos y la participación de las mujeres con especial énfasis en una perspectiva feminista de la Cooperación Internacional para el Desarrollo (CID), que incluya a América Latina y el Caribe.",
-    "Estados": ["N/A"],
-    "notas": "México: Agencia Mexicana de Cooperación Internacional para el Desarrollo, AMEXCID - Chile: Agencia Chilena de Cooperación Internacional para el Desarrollo, AGCID"
-  },
-
-  {
-    "id": "p5_Chile",
-    "Nombredelproyecto": "25 aniversario de la suscripción del TLC Chile - México",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "En ejecución",
-    "Sector": "Asuntos Económicos, Comerciales, Laborales, Política de Gobierno, Género",
-    "Fechadeinicio": "2023",
-    "Fechadetermino": "2025",
-    "status": "Finalizado",
-    "Objetivo": "Contribuir a la eventual modernización del Tratado bilateral entre ambos países, con un foco particular en Comercio Inclusivo.",
-    "Estados": ["N/A"],
-    "notas": "México: Secretaría de Economía - Chile: Subsecretaría de Relaciones Económicas Internacionales SUBREI"
-  },
-
-  {
-    "id": "p6_Chile",
-    "Nombredelproyecto": "Manejo integrado de mosquitos vectores de arbovirosis a través de la vigilancia entono-virológica en México y Chile, un abordaje comunitario, con perspectiva de género y pertinencia cultural",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "En ejecución",
-    "Sector": "Salud, Protección social",
-    "Fechadeinicio": "2024",
-    "Fechadetermino": "2026",
-    "status": "Ejecución",
-    "Objetivo": "Fortalecer capacidades técnico, científico y comunitario con influencia en política pública para la vigilancia, prevención y control del dengue y otras arbovirosis en comunidades vulnerables de México y Chile",
-    "Estados": ["Morelos"],
-    "notas": "México: Instituto Nacional de Salud Pública - Chile: Instituto de Salud Pública"
-  },
-
-  {
-    "id": "p7_Chile",
-    "Nombredelproyecto": "Fortalecimiento de la vigilancia genómica de Acinetobacter baumannii en Latinoamérica a través del establecimiento de un eje de colaboración Chile-México",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "En ejecución",
-    "Sector": "Salud, Protección social",
-    "Fechadeinicio": "2024",
-    "Fechadetermino": "2026",
-    "status": "Ejecución",
-    "Objetivo": "Fortalecer las capacidades de análisis de secuencias de A. baumannii y otras bacterias multirresistentes de importancia clínica en Chile y México.",
-    "Estados": ["N/A"],
-    "notas": "México: Instituto Nacional de Medicina Genómica - Chile: Universidad de Santiago,USACH"
-  },
-
-  {
-    "id": "p8_Chile",
-    "Nombredelproyecto": "Modelamiento matemático de procesos epidémicos incorporando estructura poblacional, regional y grupos de riesgo",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "En ejecución",
-    "Sector": "Ciencia, Tecnología, Inovacción, Salud, Protección social",
-    "Fechadeinicio": "2023",
-    "Fechadetermino": "2025",
-    "status": "Ejecución",
-    "Objetivo": "Contribuir al mejoramiento de predicción de escenarios epidemiológicos que aporten a la eficiencia y calidad de la salud pública en la toma de decisiones y creación de políticas públicas en los países participantes del proyecto.",
-    "Estados": ["Querétaro"],
-    "notas": "México: Instituto de Matemáticas de la UNAM - Chile: Universidad de Chile"
-  },
-
-  {
-    "id": "p9_Chile",
-    "Nombredelproyecto": "Liderazgo y participación política de mujeres, jóvenes y niñas indígenas para la construcción de paz",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "En ejecución",
-    "Sector": "Protección social, Género",
-    "Fechadeinicio": "2023",
-    "Fechadetermino": "2025",
-    "status": "Finalizado",
-    "Objetivo": "Esta iniciativa está en cierre y fue parte de los proyectos ganadores de la Convocatoria 2022 del Fondo Conjunto de Cooperación, cuyo objetivo fue construir una estrategia de acción para ampliar la participación política de las mujeres indígenas, desde los propios contextos y prácticas culturales.",
-    "Estados": ["Chiapas"],
-    "notas": "México: Universidad Autónoma de Chipas (UNACH)  -  Chile:  Universidad de la Frontera (UFRO)"
-  },
-
-  {
-    "id": "p10_Chile",
-    "Nombredelproyecto": "Desarrollo de una plataforma tecnológica de código abierto orientada a la integración de diversas fuentes de información para mejorar el aprovechamiento de los productos de las oficinas de estadística",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "En ejecución",
-    "Sector": "Ciencia Tecnología e Innovación, Política de Gobierno, Otros Servicios Generales de Gobierno",
-    "Fechadeinicio": "2023",
-    "Fechadetermino": "2026",
-    "status": "Finalizado",
-    "Objetivo": "Mejorar el aprovechamiento de los productos de las oficinas de estadística de México y Chile, de manera integrada,estandarizada y eficiente, a partir de la colaboración bilateral entre INEGI, e INE.",
-    "Estados": ["N/A"],
-    "notas": "México: Instituto Nacional de Estadística y Geografía, INEGI - Chile: Instituto Nacional de Estadísticas, INE"
-  },
-
-  {
-    "id": "p11_Chile",
     "Nombredelproyecto": "Estrategia de formación de recursos humanos en migración y salud, México - Chile: del diseño a la implementación de políticas y prácticas de salud en migración",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Chile",
     "Tipo de proyecto": "En ejecución",
-    "Sector": "Protección social, Migración, Movilidad Humana",
-    "Fechadeinicio": "2023",
-    "Fechadetermino": "2025",
+    "Sector": "Migración-Movilidad Humana",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Desarrollar una estrategia binacional de formación de recursos humanos en migración y salud tomando como referencia los enfoques (derechos humanos, determinantes sociales de la salud, género, interculturalidad, curso de vida y territorial) y lineamiento de desarrollo de un sistema sensible a las personas migrantes establecidos en la Política de Salud de Migrantes Internacionales para Chile y México.",
-    "Estados": ["Chiapas", "Baja California Norte"],
-    "notas": "México: Instituto Nacional de Salud Pública - Chile: Ministerio de Salud"
+    "Estados": ["N/A"],
+    "notas": "$249,800 USD"
   },
-
   {
-    "id": "p12_Chile",
+    "id": "p3_Chile",
+    "Nombredelproyecto": "Liderazgo y participación política de mujeres, jóvenes y niñas indígenas para la construcción de paz.",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Chile",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Género",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Potenciar la participación e incidencia política distribución de roles, de mujeres, jóvenes y niñas indígenas de la Región Altos de Chiapas (México) y Región de La Araucanía (Chile) desde un enfoque participativo intergeneracional e interseccional a través de diálogos interculturales entre los distintos actores/actoras comunitarias, universitarios y de instituciones públicas y sociales.",
+    "Estados": ["N/A"],
+    "notas": "$173,600 USD"
+  },
+  {
+    "id": "p4_Chile",
+    "Nombredelproyecto": "Modelamiento matemático de procesos epidémicos incorporando estructura poblacional, regional y grupos de riesgo",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Chile",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Ciencia Tecnología e Innovación CTI-enfoque en Salud",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Contribuir al mejoramiento de predicción de escenarios epidemiológicos que aporten a la eficiencia y calidad de la salud pública en la toma de decisiones y creación de políticas públicas en los países participantes del proyecto",
+    "Estados": ["N/A"],
+    "notas": "$168,500 USD"
+  },
+  {
+    "id": "p5_Chile",
+    "Nombredelproyecto": "Impulso de los derechos y participación de las mujeres, con especial énfasis en una perspectiva feminista de la cooperación",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Chile",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Género-CID-Feminista",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Impulsar los derechos y la participación de las mujeres con especial énfasis en una perspectiva feminista de la Cooperación Internacional para el Desarrollo (CID), que incluya a América Latina y el Caribe.",
+    "Estados": ["N/A"],
+    "notas": "$100,000 USD"
+  },
+  {
+    "id": "p6_Chile",
+    "Nombredelproyecto": "25 aniversario de la suscripción del TDLC Chile - México",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Chile",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Género",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Contribuir a la eventual modernización del Tratado bilateral entre ambos países, con un foco particular en Comercio Inclusivo.",
+    "Estados": ["N/A"],
+    "notas": "$60,000 USD"
+  },
+  {
+    "id": "p7_Chile",
+    "Nombredelproyecto": "Fortalecimiento de capacidades para el co-manejo pesquero y acuícola en pesquerías de pequeña escala como un aporte a las políticas públicas de México y Chile",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Chile",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Medio Ambiente",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Fortalecer capacidades y transferencia tecnológica, articulada a través del co-manejo, con la participación de la academia, los pescadores (as), gobiernos locales y regionales, con la finalidad de contribuir bajo los principios de igualdad de género e inclusión a promover el manejo pesquero y acuícola de los recursos marinos explotados por los usuarios en México y Chile.",
+    "Estados": ["N/A"],
+    "notas": "$250,000 USD"
+  },
+  {
+    "id": "p8_Chile",
+    "Nombredelproyecto": "Apoyar al empoderamiento de grupos de mujeres de la Agricultura Familiar Campesina (AFC), apicultura, pesca artesanal y procesamiento primario de alimentos en la implementación de estándares de inocuidad alimentaria como un factor en su desarrollo económico y social",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Chile",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Medio Ambiente",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Fortalecer modelos sustentables de Agricultura Familiar Campesina (AFC), de actividades conexas a la pesca artesanal, apicultura y procesamiento primario de alimentos para lograr estándares de inocuidad alimentaria a través de la gestión de sus riesgos en la producción agroalimentaria.",
+    "Estados": ["N/A"],
+    "notas": "$250,000 USD"
+  },
+  {
+    "id": "p9_Chile",
+    "Nombredelproyecto": "Efectos del Cambio Climático en los caudales de ríos y su impacto en los ecosistemas costeros y en la socioeconomía de las comunidades de pescadores de la costa de Nayarit-México y la región del Bío Bío-Chile",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Chile",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Medio Ambiente",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Promover un desarrollo sostenible de la actividad pesquera en ambos países ante los desafíos del cambio climático, diseñando estrategias de participación, comunicación e incidencia para las comunidades pesqueras.",
+    "Estados": ["N/A"],
+    "notas": "$250,000 USD"
+  },
+  {
+    "id": "p10_Chile",
     "Nombredelproyecto": "Plan de acción y colaboración Chile-México, para abordar el decenio internacional de las Lenguas Indígenas 2022-2032. Sistematización de experiencias territoriales de presentación y revitalización de lenguas indígenas",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Chile",
     "Tipo de proyecto": "En ejecución",
-    "Sector": "Derechos Humanos, Identidad",
-    "Fechadeinicio": "2023",
-    "Fechadetermino": "2025",
+    "Sector": "Derechos Humanos-Identidad",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Hoja de ruta formulada y acordada para preservar y revitalizar las lenguas indígenas de Chile y México en torno a dos ejes: la participación de los pueblos indígenas y la corresponsabilidad y coordinación interinstitucional.",
-    "Estados": ["Zacatecas","Sonora"],
-    "notas": "INSTITUCIONES PARTICIPANTES: Por México: Instituto Nacional de Lenguas Indígenas  -  Chile: Unidad Cooordinadora de Asuntos Indígenas"
+    "Estados": ["N/A"],
+    "notas": "$250,000 USD"
   },
-
+  {
+    "id": "p11_Chile",
+    "Nombredelproyecto": "Estrategia para promover e incentivar la compra y consumo de frutas y verduras en población vulnerable de Chile y México: Estudio piloto",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Chile",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Protección Social (Salud)",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Contribuir a mejorar la calidad de la dieta de los hogares en situación de vulnerabilidad, a través del conocimiento, actitudes, compra y consumo de frutas y verduras en hogares en situación de vulnerabilidad incrementado.",
+    "Estados": ["N/A"],
+    "notas": "$292,385 USD"
+  },
+  {
+    "id": "p12_Chile",
+    "Nombredelproyecto": "Establecimiento de un eje de colaboración Chile-México para la vigilancia genómica del virus SARS-CoV-2 en Latinoamérica: intercambio técnico y académico para fortalecer las capacidades de vigilancia epidemiológica en la región",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Chile",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Ciencia Tecnología e Innovación CTI-Salud",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Contribuir al esquema de vigilancia epidemiológica en América Latina a través del fortalecimiento de un eje de secuenciación del genoma de SARS-CoV-2 entre Chile y México.",
+    "Estados": ["N/A"],
+    "notas": "$398,308 USD"
+  },
   {
     "id": "p13_Chile",
     "Nombredelproyecto": "Fortalecimiento e innovación de los sistemas de compra pública de Nuevo León, Puebla y Chile",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Chile",
     "Tipo de proyecto": "En ejecución",
-    "Sector": "Asuntos Económicos, Comerciales, Laborales",
-    "Fechadeinicio": "2024",
-    "Fechadetermino": "2025",
+    "Sector": "Gobierno Digital",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Implementar herramientas innovadoras en los sistemas de compra pública que ayuden a fortalecer la transparencia y eficiencia de los procesos, así como contribuir a una mayor inclusión, en los sistemas y procesos de compras de Chile y México (Nuevo León y Puebla).",
-    "Estados": ["Monterrey"],
-    "notas": "México: Secretaría General de Administración del Estado de Puebla Dirección General de Compras Públicas del Estado de Nuevo León - Chile: Chile Compras"
+    "Estados": ["N/A"],
+    "notas": "$154,800 USD"
   },
-
   {
     "id": "p14_Chile",
+    "Nombredelproyecto": "Manejo integrado de mosquitos vectores de arbovirosis a través de la vigilancia entomo-virológica en México y Chile, un abordaje comunitario, con perspectiva de género y pertinencia cultural",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Chile",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "CTI-Salud",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Fortalecer capacidades técnico, científico y comunitario con influencia en política pública para la vigilancia, prevención y control del dengue y otras arbovirosis en comunidades vulnerables de México y Chile",
+    "Estados": ["N/A"],
+    "notas": "$250,000 USD"
+  },
+  {
+    "id": "p15_Chile",
+    "Nombredelproyecto": "Fortalecimiento de la vigilancia genómica de Acinetobacter baumannii en Latinoamérica a través del establecimiento de un eje de colaboración Chile-México",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Chile",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Ciencia Tecnología e Innovación CTI-Salud",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Fortalecer las capacidades de análisis de secuencias de A. baumannii y otras bacterias multirresistentes de importancia clínica en Chile y México.",
+    "Estados": ["N/A"],
+    "notas": "$250,000 USD"
+  },
+  {
+    "id": "p16_Chile",
     "Nombredelproyecto": "Modelo de desarrollo para fortalecer las capacidades sociales y políticas de las mujeres en zonas rurales y semiurbanas en Chile y México",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Chile",
     "Tipo de proyecto": "En ejecución",
-    "Sector": "Política de Gobierno, Género",
-    "Fechadeinicio": "2024",
-    "Fechadetermino": "2026",
-    "status": "Finalizado",
-    "Objetivo": "Atender las barreras de capacidades que limitan y las barreras estructurales que excluyen a las mujeres de los espacios públicos, en especial aquellos de toma de decisión",
-    "Estados": ["Puebla"],
-    "notas": "México: Ayuntamiento de Calpan - Chile: Municipalidad de Santa Juana"
+    "Sector": "Género",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Atender las barreras de capacidades que limitan y las barreras estructurales que excluyen a las mujeres de los espacios públicos, en especial aquellos de toma de decisión.",
+    "Estados": ["N/A"],
+    "notas": "$250,000 USD"
   },
-
   {
-    "id": "p15_Chile",
+    "id": "p17_Chile",
+    "Nombredelproyecto": "Desarrollo de una plataforma tecnológica de código abierto orientada a la integración de diversas fuentes de información para mejorar el aprovechamiento de los productos de las oficinas de estadística",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Chile",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Gobierno Dgitial",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Mejorar el aprovechamiento de los productos de las oficinas de estadística de México y Chile, de manera integrada, estandarizada y eficiente, a partir de la colaboración bilateral entre INEGI, e INE.",
+    "Estados": ["N/A"],
+    "notas": "$109,314 USD"
+  },
+  {
+    "id": "p18_Chile",
     "Nombredelproyecto": "Alianza estratégica para el fortalecimiento de las capacidades de vigilancia de micotoxinas en Chile y México: Una mirada hacia la salud pública y seguridad alimentaria",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Chile",
     "Tipo de proyecto": "En ejecución",
-    "Sector": "Ciencia Tecnología e Innovación",
-    "Fechadeinicio": "2024",
-    "Fechadetermino": "2026",
+    "Sector": "Ciencia Tecnología e Innovación CTI-Salud",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Fortalecer y promover las capacidades instrumentales, humanas y el alcance de programas de monitoreo de micotoxinas en productos de alto consumo en Chile y México",
     "Estados": ["N/A"],
-    "notas": "México: Centro de Investigación en Alimentación y Desarrollo A.C. (CIAD) - Chile: Secretaría Regional Ministerial de Salud, Región Metropolitana "
+    "notas": "$201,400 USD"
   },
-
   {
-    "id": "p16_Chile",
+    "id": "p19_Chile",
     "Nombredelproyecto": "Tecnologías nucleares y biotecnológicas para mejorar la sustentabilidad de ecosistemas forestales afectados por el cambio climático en México y Chile",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Chile",
     "Tipo de proyecto": "En ejecución",
-    "Sector": "Ciencia Tecnología e Innovación",
-    "Fechadeinicio": "2024",
-    "Fechadetermino": "2026",
+    "Sector": "Ciencia Tecnología e Innovación CTI-Medio Ambiente",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
-    "Objetivo": "Promover la conservación de los bosques y el desarrollo sustentable de las comunidades rurales y la actividad forestal para afrontar los desafíos del cambio climático",
-    "Estados": ["Estado de México"],
-    "notas": "México: Instituto Nacional de Investigaciones Nucleares - Chile: Comisión Chilena de Energía Nuclear"
+    "Objetivo": "Promover la conservación de los bosques y el desarrollo sustentable de las comunidades rurales y la actividad forestal para afrontar los desafíos del cambio climático.",
+    "Estados": ["N/A"],
+    "notas": "$203,458 USD"
   },
-
   {
-    "id": "p17_Chile",
+    "id": "p20_Chile",
     "Nombredelproyecto": "Intercambio de tecnología para el control de vectores y nematodos gastrointestinales",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Chile",
     "Tipo de proyecto": "En ejecución",
-    "Sector": "Ciencia Tecnología e Innovación",
-    "Fechadeinicio": "2024",
-    "Fechadetermino": "2026",
+    "Sector": "Ciencia Tecnología e Innovación CTI-Salud",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
-    "Objetivo": "Transferir tecnologías de México a Chile e implementarlas en ambos países para:El control de parásitos de pequeños rumiantes y  el control de chinches (vinchucas) que transmiten el protozoo causante de la enfermedad de Chagas",
-    "Estados": ["Morelos"],
-    "notas": "México: Universidad Nacional Autónoma de México - Chile: Universidad de O’Higgins (UOH), Instituto de Ciencias Agroalimentarias, Animales y Ambientales (ICA3) "
+    "Objetivo": "Transferir tecnologías de México a Chile e implementarlas en ambos países para: (i) el control de parásitos de pequeños rumiantes y (ii) el control de chinches (vinchucas) que transmiten el protozoo causante de la enfermedad de Chagas.",
+    "Estados": ["N/A"],
+    "notas": "$247,600 USD"
   },
-
   {
-    "id": "p18_Chile",
-    "Nombredelproyecto": "El Fondo que Queremos: Fortalecimiento Fondo México - Chile",
+    "id": "p21_Chile",
+    "Nombredelproyecto": "El Fondo que Queremos",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Chile",
     "Tipo de proyecto": "En ejecución",
-    "Sector": "Política de Gobierno, Género",
-    "Fechadeinicio": "2022",
-    "Fechadetermino": "2026",
+    "Sector": "Gobierno Digital-Género",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Mejorar el funcionamiento del Fondo Conjunto de Cooperación Chile - México de acuerdo a las prioridades político-técnicas establecidas por ambos países, a partir de la revisión de las fortalezas y debilidades detectadas en el estudio externo de evaluación 2007-2017.",
     "Estados": ["N/A"],
-    "notas": "México: Agencia Mexicana de Cooperación Internacional para el Desarrollo, AMEXCID - Chile: Agencia Chilena de Cooperación Internacional para el Desarrollo, AGCID"
+    "notas": "$443,456 USD"
   },
-
-  {
-    "id": "p19_Chile",
-    "Nombredelproyecto": "Preparación, Respuestas y Aprendizajes Frente a la Pandemia: Una Mirada Comparada Chile-México a Través de las Experiencias Territoriales",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "En ejecución",
-    "Sector": "Salud, Protección social",
-    "Fechadeinicio": "2024",
-    "Fechadetermino": "2026",
-    "status": "Finalizado",
-    "Objetivo": "Pendiente",
-    "Estados": ["N/A"],
-    "notas": "Pendiente"
-  },
-
-
-  {
-    "id": "p20_Chile",
-    "Nombredelproyecto": "Fortalecimiento de capacidades para el co-manejo pesquero y acuícola en pesquerías de pequeña escala como un aporte a las políticas públicas de México y Chile",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "En ejecución",
-    "Sector": "Protección Ambiental, Agropecuario, Silvicultura, Pesca",
-    "Fechadeinicio": "2024",
-    "Fechadetermino": "2026",
-    "status": "Ejecución",
-    "Objetivo": "Fortalecer capacidades y transferencia tecnológica, articulada a través del co-manejo, con la participación de la academia, los pescadores (as), gobiernos locales y regionales, con la finalidad de contribuir bajo los principios de igualdad de género e inclusión a promover el manejo pesquero y acuícola de los recursos marinos explotados por los usuarios en México y Chile.",
-    "Estados": ["Yucatán"],
-    "notas": "México: Instituto Mexicano de Investigación en Pesca y Acuacultura (IMIPAS) - Chile: Instituto de Fomento Pesquero (IFOP)"
-  },
-
-  {
-    "id": "p21_Chile",
-    "Nombredelproyecto": "Apoyar al empoderamiento de grupos de mujeres de la Agricultura Familiar Campesina (AFC), apicultura, pesca artesanal y procesamiento primario de alimentos en la implementación de estándares de inocuidad alimentaria como un factor en su desarrollo económico y social",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "En ejecución",
-    "Sector": "Protección Ambiental, Agropecuario, Silvicultura, Pesca",
-    "Fechadeinicio": "2024",
-    "Fechadetermino": "2026",
-    "status": "Finalizado",
-    "Objetivo": "Fortalecer modelos sustentables de Agricultura Familiar Campesina (AFC), de actividades conexas a la pesca artesanal, apicultura y procesamiento primario de alimentos para lograr estándares de inocuidad alimentaria a través de la gestión de sus riesgos en la producción agroalimentaria",
-    "Estados": ["Jalisco"],
-    "notas": "México: Agencia de Sanidad Inocuidad y Calidad Agroalimentaria de Jalisco (ASICA) - Chile: la Agencia Chilena para la Inocuidad y la Calidad Alimentaria (ACHIPIA)"
-  },
-
   {
     "id": "p22_Chile",
-    "Nombredelproyecto": "Efectos del Cambio Climático en los caudales de ríos y su impacto en los ecosistemas costeros y en la socioeconomía de las comunidades de pescadores de la costa de Nayarit-México y la región del Bío Bío-Chile",
+    "Nombredelproyecto": "Restauración y Conservación del Mural Tupahue",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Chile",
     "Tipo de proyecto": "En ejecución",
-    "Sector": "Protección Ambiental, Agropecuario, Silvicultura, Pesca",
-    "Fechadeinicio": "2024",
-    "Fechadetermino": "2026",
+    "Sector": "Patrimonio Histórico",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
-    "Objetivo": "Promover un desarrollo sostenible de la actividad pesquera en ambos países ante los desafíos del cambio climático, diseñando estrategias de participación, comunicación e incidencia para las comunidades pesqueras.",
-    "Estados": ["Nayarit"],
-    "notas": "México: Universidad Autónoma de Nayarit - Chile: Universidad del Bío Bío"
+    "Objetivo": "Restaurar integralmente una obra patrimonio histórico cultural chileno de origen mexicano. Una aportación del arquitecto y muralista Juan O´Gorman.",
+    "Estados": ["N/A"],
+    "notas": "$1,004,226 USD"
   },
-
   {
-    "id": "p23_Chile_C2025_1",
-    "Nombredelproyecto": "Entornos Escolares Seguros",
+    "id": "p23_Chile",
+    "Nombredelproyecto": "Iniciativa Triangular. Optimizando la atención, protección y reintegración de poblaciones en movilidad humana en El Salvador, Guatemala y Honduras",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Chile",
-    "Tipo de proyecto": "Convocatoria 2025",
-    "Sector": "Ciencia Tecnología e Innovación",
-    "Fechadeinicio": "2026",
-    "Fechadetermino": "2027",
-    "status": "Planeación",
-    "Objetivo": "Reducir significativamente las muertes y lesiones graves en entornos escolares de Chile y México mediante la implementación conjunta de soluciones tecnológicas, urbanas, participativas y replicables en seguridad vial.",
-    "Estados": ["Yucatán"],
-    "notas": "18 meses."
-  },
-
-{
-    "id": "p24_Chile_C2025_2",
-    "Nombredelproyecto": "Fortalecimiento de Capacidades y Transferencia de Conocimientos para la Detección y Monitoreo de Toxinas Marinas en México y Chile: Una Alianza entre Investigadores, Instituciones Públicas y Pescadores Artesanales.",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Convocatoria 2025",
-    "Sector": "Ciencia Tecnología e Innovación",
-    "Fechadeinicio": "2026",
-    "Fechadetermino": "2027",
-    "status": "Planeación",
-    "Objetivo": "Fortalecer las capacidades técnicas y científicas en detección y monitoreo de toxinas marinas en México y Chile, mediante procesos de mejoramiento técnico y de gestión a personas funcionarias públicas, personas dedicadas a la investigación y personas pescadoras artesanales.",
-    "Estados": ["Ciudad de México", "Oaxaca"],
-    "notas": "24 meses."
-  },
-
-{
-    "id": "p25_Chile_C2025_3",
-    "Nombredelproyecto": "Fortalecimiento de la gobernanza ambiental local a través de la educación ambiental, con la participación ciudadana, desde un enfoque de derechos humanos, territorial y pertinencia socioambiental, para enfrentar la actual crisis",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Convocatoria 2025",
-    "Sector": "Derechos Humanos",
-    "Fechadeinicio": "2026",
-    "Fechadetermino": "2027",
-    "status": "Planeación",
-    "Objetivo": "Contribuir al fortalecimiento de una ciudadanía ambiental activa, informada y corresponsable en Chile y México, mediante el impulso de modelos participativos de gobernanza socioambiental y procesos educativos con enfoque de derechos humanos, equidad de género, pertinencia cultural y sostenibilidad, que promuevan la justicia ambiental, la inclusión social y la participación efectiva.",
-    "Estados": ["Estado de México", "Hidalgo", "Jalisco"],
-    "notas": "24 meses."
-  },
-
-{
-    "id": "p26_Chile_C2025_4",
-    "Nombredelproyecto": "Plan integrado de protección de derechos de niñas, niños y adolescentes frente a riesgos en ambientes digitales",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Convocatoria 2025",
-    "Sector": "Derechos Humanos",
-    "Fechadeinicio": "2026",
-    "Fechadetermino": "2027",
-    "status": "Planeación",
-    "Objetivo": "Garantizar el ejercicio pleno de los derechos de las niñas, niños y adolescentes en entornos digitales, fortaleciendo las capacidades de los gobiernos locales para prevenir y responder ante situaciones de ciberviolencias.",
-    "Estados": ["Estado de México"],
-    "notas": "24 meses."
-  },
-
-{
-    "id": "p27_Chile_C2025_5",
-    "Nombredelproyecto": "Autonomía y dignidad en la vejez: Cooperación Chile-México por cuidados, participación y acceso a la justicia con enfoque de derechos humanos",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Convocatoria 2025",
-    "Sector": "Derechos Humanos",
-    "Fechadeinicio": "2026",
-    "Fechadetermino": "2027",
-    "status": "Planeación",
-    "Objetivo": "Favorecer el ejercicio de los derechos humanos de las personas mayores en Chile y México, a través de políticas públicas inclusivas, de cuidados, participación y  acceso a la justicia.",
-    "Estados": ["N/A"],
-    "notas": "24 meses."
-  },
-
-{
-    "id": "p28_Chile_C2025_6",
-    "Nombredelproyecto": "Educa Social-Mente: avanzando juntos en el cuidado y bienestar de nuestras niñas, niños y adolescentes.",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Convocatoria 2025",
-    "Sector": "Derechos Humanos",
-    "Fechadeinicio": "2026",
-    "Fechadetermino": "2027",
-    "status": "Planeación",
-    "Objetivo": "Contribuir al bienestar y salud mental de niñas, niños y adolescentes, mediante un modelo basado en la alfabetización en salud mental de los agentes educativos, reproducible y escalable",
-    "Estados": ["Estado de México"],
-    "notas": "24 meses."
-  },
-
-{
-    "id": "p29_Chile_C2025_7",
-    "Nombredelproyecto": "Robustecimiento de las estadísticas sobre uso del tiempo y el trabajo no remunerado para la visibilización de las mujeres rurales en México y Chile.",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Convocatoria 2025",
-    "Sector": "Género",
-    "Fechadeinicio": "2026",
-    "Fechadetermino": "2027",
-    "status": "Planeación",
-    "Objetivo": "Robustecimiento de las estadísticas sobre uso del tiempo y el trabajo no remunerado de las mujeres en las zonas rurales de México y Chile.",
-    "Estados": ["N/A"],
-    "notas": "24 meses."
-  },
-
-{
-    "id": "p30_Chile_C2025_8",
-    "Nombredelproyecto": "ChatBot para la gestión de casos y atención a víctimas con medidas de protección a través del Plan de Atención Victimal con enfoque de género",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Convocatoria 2025",
-    "Sector": "Género",
-    "Fechadeinicio": "2026",
-    "Fechadetermino": "2027",
-    "status": "Planeación",
-    "Objetivo": "Reforzar los canales de comunicación entre las instituciones, víctimas con medidas de protección, optimizando el proceso de canalización de casos y disminuyendo la revictimización.",
-    "Estados": ["Monterrey"],
-    "notas": "15 meses."
-  },
-
-{
-    "id": "p31_Chile_C2025_9",
-    "Nombredelproyecto": "Tejiendo Economías para la Igualdad. Laboratorio Intercultural de Proyectos de Economía Social Solidaria (ESS).",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Convocatoria 2025",
-    "Sector": "Género",
-    "Fechadeinicio": "2026",
-    "Fechadetermino": "2027",
-    "status": "Planeación",
-    "Objetivo": "Contribuir al fortalecimiento de la economía social solidaria en contextos interculturales mediante el desarrollo de capacidades comunitarias para la autogestión de iniciativas económicas sostenibles, inclusivas y con perspectiva de género en México y Chile.",
-    "Estados": ["Aguascalientes"],
-    "notas": "24 meses."
-  },
-
-{
-    "id": "p32_Chile_C2025_10",
-    "Nombredelproyecto": "Alianza estratégica para el intercambio de experiencias y buenas prácticas en materia de modernización, digitalización e implementación de inteligencia artificial en procesos internos, que incidan en una mejora de la experiencia usuaria: codiseño de piloto escalable.",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Convocatoria 2025",
-    "Sector": "Gobierno Digital",
-    "Fechadeinicio": "2026",
-    "Fechadetermino": "2027",
-    "status": "Planeación",
-    "Objetivo": "Diseñar un piloto de implementación en el cual se identifiquen procesos y espacios de oportunidad específica para mejorar la eficiencia, eficacia y efectividad de los procesos internos, mediante lógicas de modernización, digitalización e inteligencia artificial que mejoren la atención a las y los usuarios de los servicios a la ciudadanía.",
-    "Estados": ["Yucatán"],
-    "notas": "18 meses."
-  },
-
-{
-    "id": "p33_Chile_C2025_11",
-    "Nombredelproyecto": "Fortalecimiento de la acuicultura sostenible de moluscos bivalvos mediante la cooperación Chile-México en la Región de Los Lagos y Baja California",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Convocatoria 2025",
-    "Sector": "Medio Ambiente",
-    "Fechadeinicio": "2026",
-    "Fechadetermino": "2027",
-    "status": "Planeación",
-    "Objetivo": "Contribuir al fortalecimiento sostenible y equitativo de la acuicultura de pequeña escala mediante la mejora tecnológica, organizativa y social del cultivo de Magallana gigas, con enfoque de género, en la Región de Los Lagos (Chile) y San Quintín, Baja California (México).",
-    "Estados": ["Baja California"],
-    "notas": "24 meses."
-  },
-
-{
-    "id": "p34_Chile_C2025_12",
-    "Nombredelproyecto": "Fortalecimiento de capacidades para la cuantificación, mitigación y seguimiento de las emisiones de Carbono Negro, en apoyo al cumplimiento de los compromisos internacionales de reducción de este forzante climático, en el marco de las NDC 2025 de Chile y de México.",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Convocatoria 2025",
-    "Sector": "Medio Ambiente",
-    "Fechadeinicio": "2026",
-    "Fechadetermino": "2027",
-    "status": "Planeación",
-    "Objetivo": "Contribuir al fortalecimiento de las capacidades institucionales a nivel nacional y regional, incluyendo organismos públicos, instituciones académicas y organizaciones de la sociedad civil, para mejorar la gestión de acciones orientadas al cumplimiento de las metas de mitigación del Carbono Negro establecidas en las metas nacionales de Chile y de México.",
-    "Estados": ["Puebla"],
-    "notas": "24 meses."
-  },
-
-{
-    "id": "p35_Chile_C2025_13",
-    "Nombredelproyecto": "Estudio y saneamiento de efluentes de agua hospitalarios mediante la transformación de contaminantes emergentes: uso de bio-nanocatalizadores auto-ensamblables.",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Convocatoria 2025",
-    "Sector": "Medio Ambiente",
-    "Fechadeinicio": "2026",
-    "Fechadetermino": "2027",
-    "status": "Planeación",
-    "Objetivo": "Desarrollar un modelo integral para el estudio, tratamiento y saneamiento de efluentes hospitalarios, mediante la identificación y transformación de contaminantes emergentes a través del uso de bio-nanocatalizadores autoensamblables, con el fin de reducir su impacto ambiental.",
-    "Estados": ["Baja California"],
-    "notas": "24 meses."
-  },
-
-  {
-    "id": "p36_Chile_AD_1",
-    "Nombredelproyecto": "Cooperación técnica para la transferencia de conocimientos en edición universitaria con enfoque de género y los derechos humanos",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Asignación Directa",
-    "Sector": "Educación, Derechos Humanos",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2027",
-    "status": "Ejecución",
-    "Objetivo": "Promover el intercambio de conocimientos, buenas prácticas y acciones entre la Universidad de Chile (U Chile) y la Universidad Nacional Autónoma de México (UNAM) que permitan fortalecer el acceso abierto y democrático a los derechos humanos, la cultura de paz, el enfoque de género y la publicación de textos que aborden estas temáticas.",
-    "Estados": ["N/A"],
-    "notas": "Instituciones: la Universidad de Chile (U Chile) y la Universidad Nacional Autónoma de México (UNAM)"
-  },
-
-    {
-    "id": "p37_Chile_AD_2",
-    "Nombredelproyecto": "Intercambio de buenas prácticas para prevenir y combatir la explotación sexual de niñas, niños y adolescentes de Chile y México",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Asignación Directa",
-    "Sector": "Derechos Humanos",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2027",
-    "status": "Planeación",
-    "Objetivo": "Fortalecer las capacidades institucionales y de protección de derechos de niñas, niños y adolescentes, al evaluar el Programa Estatal para la Prevención, Combate y Sanción de los Delitos en Materia de Trata de Personas y el Plan de Acción en contra de la Explotación Sexual y Comercial de Niñas, Niños y Adolescentes desarrollados en el Estado de Quintana Roo, así como las acciones y programas implementados en el Estado de Tlaxcala para la restitución de derechos y la atención especializada de niñas, niños y adolescentes, en coordinación con la Procuraduría Estatal y las 60 Procuradurías Municipales de Protección.",
-    "Estados": ["Quintana Roo", "Tlaxcala"],
-    "notas": "Instituciones: Sistema Nacional de Protección Integral de los Derechos de Niñas, Niños y Adolescentes (SIPINNA), Gobierno del Estado de Quintana Roo y DIF Tlaxcala "
-  },
-
-      {
-    "id": "p38_Chile_AD_3",
-    "Nombredelproyecto": "Reconstrucción de la Escuela Primaria René Juárez Cisneros",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Asignación Directa",
-    "Sector": "Educación",
-    "Fechadeinicio": "2026",
-    "Fechadetermino": "2027",
-    "status": "Planeación",
-    "Objetivo": "contribuir en el proceso de reconstrucción y rehabilitación de la Escuela Primaria “René Juárez Cisneros” ubicada en Acapulco, Guerrero y detonar un proceso de cohesión social y educación para la paz  en las comunidades de su alrededor.",
-    "Estados": ["Guerrero"],
-    "notas": "Presupuesto; 250,000 USD"
-  },
-
-      {
-    "id": "p39_Chile_ADT_1",
-    "Nombredelproyecto": "Fortalecimiento de Capacidades en Maricultura de peces y bivalvos en la costa Pacífica de Costa Rica para un Desarrollo Sostenible con base a Economía Circular y con Equidad de Género",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Asignación Directa - Triangular",
-    "Sector": "Desarrollo productivo, Medio Ambiente, Género",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2027",
-    "status": "Ejecución",
-    "Objetivo": "México en alianza con Chile, apoyará a Costa Rica en sus esquemas de fortalecimiento de capacidades técnicas, productivas y organizativas en el ámbito de la maricultura artesanal sostenible (siembra de peces y moluscos marinos), con énfasis en cinco comunidades de su costa del Pacífico.",
-    "Estados": ["Baja California Norte"],
-    "notas": "Instituciones: Universidad Autónoma de Baja California (UABC) por México, la Universidad Católica del Norte de Chile y con la coordinación nacional del Parque Marino del Pacífico (PMP), de la Universidad Nacional (UNA) y del Ministerio de Medio Ambiente y Energía (MINAE) de Costa Rica."
-  },
-
-    {
-    "id": "p40_Chile_ADT_2",
-    "Nombredelproyecto": "Salud, embarazo y género. Avanzando hacia servicios de salud amigables para adolescentes en el marco de la implementación del Plan Estratégico para la Prevención del Embarazo en Adolescentes de Centroamérica y República Dominicana",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Asignación Directa - Triangular",
-    "Sector": "Salud, Protección social",
-    "Fechadeinicio": "2024",
-    "Fechadetermino": "2025",
-    "status": "Ejecución",
-    "Objetivo": "Contribuir a la prevención del embarazo en adolescentes por medio de implementación de acciones intersectoriales en la región SICA, en el marco del Plan Estratégico de Prevención de Embarazo en Adolescentes en Centroamérica y República Dominicana",
-    "Estados": ["N/A"],
-    "notas": "Chile: AGCID - México: AMEXCID, SICA: Secretaría Ejecutiva del Consejo de Ministros de Salud de Centroamérica y República Dominicana (SE- COMISCA)"
-  },
-    {
-    "id": "p41_Chile_ADT_3",
-    "Nombredelproyecto": "Optimizando la atención, protección y reintegración de poblaciones en movilidad humana en El Salvador, Guatemala y Honduras",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Chile",
-    "Tipo de proyecto": "Asignación Directa - Triangular",
-    "Sector": "Migración, Movilidad Humana",
-    "Fechadeinicio": "2024",
-    "Fechadetermino": "2026",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Migración (Movilidad Humana)",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Optimizar mecanismos institucionales para la gestión, protección y reintegración, de poblaciones en movilidad en El Salvador, Guatemala y Honduras, a fin de contribuir a una movilidad humana segura, ordenada y regular con perspectiva de Derechos Humanos, a través de la asistencia técnica de instituciones públicas de Chile y México.",
     "Estados": ["N/A"],
-    "notas": "Chile: MINREL-División de Migraciones - México: AMEXCID, INM, COMAR, CONOCER - El Salvador: Viceministerio de Diáspora y Movilidad Humana y la Agencia de El Salvador para la Cooperación Internacional - Guatemala: Secretaría de Planificación y Programación de la Presidencia, el Instituto Guatemalteco de Migración y el Ministerio del Trabajo - Honduras: Subsecretaría de Asuntos Consulares y Migratorios de la Secretaría de Relaciones Exteriores y Cooperación internacional."
+    "notas": "$400,000 USD"
   },
-
-    {
+  {
+    "id": "p24_Chile",
+    "Nombredelproyecto": "Iniciativa triangular, Salud, embarazo y género. Avanzando hacia servicios de salud amigables para adolescentes en el marco de la implementación del Plan Estratégico para la Prevención del Embarazo en Adolescentes de Centroamérica y República Dominicana",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Chile",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Protección social (salud)",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Contribuir a la prevención del embarazo en adolescentes por medio de implementación de acciones intersectoriales en la región SICA, en el marco del Plan Estratégico de Prevención de Embarazo en Adolescentes en Centroamérica y República Dominicana.",
+    "Estados": ["N/A"],
+    "notas": "$100,000 USD"
+  },
+  {
+    "id": "p25_Chile",
+    "Nombredelproyecto": "Proyecto Maricultura Sostenible",
+    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
+    "Pais": "Chile",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Medio Ambiente",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
+    "status": "Ejecución",
+    "Objetivo": "Fortalecer la producción de maricultura (peces y moluscos bivalvos) a pequeña escala en la Costa del Pacífico de Costa Rica.",
+    "Estados": ["N/A"],
+    "notas": "$200,000 USD"
+  },
+  {
     "id": "p1_Uruguay",
     "Nombredelproyecto": "Mejora de la sostenibilidad de la ganadería en México y Uruguay: un solo bienestar - una sola salud",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Uruguay",
+    "Tipo de proyecto": "En ejecución",
     "Sector": "Agropecuario",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2027",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Contribuir a la sostenibilidad de los sistemas de producción ganaderos en México y en Uruguay, con el bienestar animal como componente fundamental de la misma.",
-    "Estados": ["Estado de México"],
-    "notas": "Monto asignado: 95,000 USD"
+    "Estados": ["N/A"],
+    "notas": "$95,000 USD"
   },
-
-    {
+  {
     "id": "p2_Uruguay",
     "Nombredelproyecto": "Red Latinoamericana de Neuroprotección y Nutrigenómica (REDLANN). Fase II: Fortalecimiento e intercambio de capacidades para avanzar en la protección de la salud cerebral y mental de la primera infancia (propuesta multilateral con Chile, Brasil y Ecuador)",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Uruguay",
-    "Sector": "Ciencia Tecnología e Innovación",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2027",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Ciencia, tecnología e innovación",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Consolidar y expandir REDLANN como red de excelencia latinoamericana en neuroprotección y nutrigenómica para favorecer a los niños de primera infancia.",
     "Estados": ["N/A"],
-    "notas": "Monto asignado: 95,000 USD"
+    "notas": "$95,000 USD"
   },
-
-    {
+  {
     "id": "p3_Uruguay",
     "Nombredelproyecto": "Establecimiento de un Modelo Piloto de Nodos de Bioimagenología en América Latina: Cooperación entre México y Uruguay para una Infraestructura Regional",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Uruguay",
-    "Sector": "Ciencia Tecnología e Innovación",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2027",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Ciencia, tecnología e innovación",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Implementar una modelo piloto de coordinación de infraestructuras de investigación en bioimagenología avanzada entre Uruguay y México.",
     "Estados": ["N/A"],
-    "notas": "Monto asignado: 78,650 USD"
+    "notas": "$78,650 USD"
   },
-
-
-    {
+  {
     "id": "p4_Uruguay",
     "Nombredelproyecto": "Ka’an–Río: Cooperación entre destinos con alma",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Uruguay",
-    "Sector": "Comercio e Industria",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2027",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Comercio e industria",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Posicionar a Maya Ka’an (con epicentro en Felipe Carrillo Puerto, México) y al Departamento de Río Negro (Uruguay) como destinos binacionales modelo de turismo comunitario con identidad territorial.",
-    "Estados": ["Quintana Roo"],
-    "notas": "Monto asignado: 69,000 USD"
+    "Estados": ["N/A"],
+    "notas": "$69,000 USD"
   },
-
-
-    {
+  {
     "id": "p5_Uruguay",
-    "Nombredelproyecto": "Rutas del Queso de Colonia y Cotija: Modelos de gestión colaborativa para el desarrollo regional a través de la innovación y la consolidación del valor local entre Colonia y Michoacán.",
+    "Nombredelproyecto": "Rutas del Queso de Colonia y Cotija: Modelos de gestión colaborativa para el desarrollo regional a través de la innovación y la consolidación del valor local entre Colonia y Michoacán",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Uruguay",
-    "Sector": "Comercio e Industria",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2027",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Comercio e industria",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Fortalecer el desarrollo económico regional mediante el intercambio y aplicación de modelos de gestión colaborativa e innovación en la cadena de valor del queso.",
-    "Estados": ["Michoacán"],
-    "notas": "Monto asignado: 79,104 USD"
+    "Estados": ["N/A"],
+    "notas": "$79,104 USD"
   },
-
-
-    {
+  {
     "id": "p6_Uruguay",
     "Nombredelproyecto": "Saberes que conectan: innovación, producción y territorio como pilares para el desarrollo sostenible de la gastronomía tradicional y el turismo productivo de Aguascalientes, México y San José, Canelones y Florida, Uruguay",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Uruguay",
-    "Sector": "Comercio e Industria",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2027",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Comercio e industria",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Promover el desarrollo sostenible a través de la valorización de los productos alimentarios tradicionales de San José, Uruguay y Aguascalientes, México.",
-    "Estados": ["Aguascalientes"],
-    "notas": "Monto asignado:100,000 USD"
+    "Estados": ["N/A"],
+    "notas": "$100,000 USD"
   },
-
-
-    {
+  {
     "id": "p7_Uruguay",
-    "Nombredelproyecto": "Entramados: Fortalecimiento de las estrategias sociales de abordaje comunitario para la promoción de sociedades del cuidado en México y Uruguay.",
+    "Nombredelproyecto": "Entramados: Fortalecimiento de las estrategias sociales de abordaje comunitario para la promoción de sociedades del cuidado en México y Uruguay",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Uruguay",
-    "Sector": "Desarrollo social",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2027",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Desarrollo Social",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Contribuir al fortalecimiento de estrategias de abordaje territorial de las políticas sociales y de cuidados en México y en Uruguay.",
-    "Estados": ["Ciudad de México"],
-    "notas": "Monto asignado: 60,000 USD"
+    "Estados": ["N/A"],
+    "notas": "$60,000 USD"
   },
-  
-    {
+  {
     "id": "p8_Uruguay",
     "Nombredelproyecto": "Atención y prevención de delitos sexuales contra niñas, niños y adolescentes en el Estado Tlaxcala y Uruguay",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Uruguay",
-    "Sector": "Desarrollo social",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2027",
+    "Tipo de proyecto": "En ejecución",
+    "Sector": "Desarrollo Social",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Fortalecer las capacidades institucionales para la atención y prevención de delitos sexuales.",
-    "Estados": ["Tlaxcala"],
-    "notas": "Monto asignado: 95,000 USD"
+    "Estados": ["N/A"],
+    "notas": "$95,000 USD"
   },
-
-    {
+  {
     "id": "p9_Uruguay",
-    "Nombredelproyecto": "Construir servicios de Salud Mental y Adicciones libres de violencia y discriminación: Un Enfoque Binacional México–Uruguay.",
+    "Nombredelproyecto": "Construir servicios de Salud Mental y Adicciones libres de violencia y discriminación: Un Enfoque Binacional México–Uruguay",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Uruguay",
+    "Tipo de proyecto": "En ejecución",
     "Sector": "Gobernabilidad",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2027",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Fortalecer la cooperación y las capacidades técnicas de las instituciones en la protección de los derechos de las personas usuarias de los servicios de internación por razones de salud mental y tratamiento de adicciones.",
-    "Estados": ["Ciudad de México"],
-    "notas": "Monto asignado: 95,055 USD"
-  
- 
+    "Estados": ["N/A"],
+    "notas": "$95,055 USD"
   },
-
-    {
+  {
     "id": "p10_Uruguay",
     "Nombredelproyecto": "Fortalecimiento de capacidades científico-tecnológicas en energía eólica: México–Uruguay",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Uruguay",
+    "Tipo de proyecto": "En ejecución",
     "Sector": "Medio Ambiente",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2027",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Fortalecer las capacidades científico-tecnológicas en el área de la energía eólica entre México-Uruguay.",
     "Estados": ["N/A"],
-    "notas": "Monto asignado: 74,496 USD"  
+    "notas": "$74,496 USD"
   },
-
-    {
+  {
     "id": "p11_Uruguay",
     "Nombredelproyecto": "Adolescencia y Juventudes que cuidan: Red Binacional por la Salud Mental",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Uruguay",
+    "Tipo de proyecto": "En ejecución",
     "Sector": "Salud",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2027",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Promover el protagonismo de las adolescencias y juventudes en la construcción de una red binacional por la salud mental a través del fortalecimiento de la cooperación entre México y Uruguay.",
-    "Estados": ["Querétaro"],
-    "notas": "Monto asignado: 80,000 USD"
-  
- 
+    "Estados": ["N/A"],
+    "notas": "$80,000 USD"
   },
-
-    {
-    "id": "p12_Uruguay",
-    "Nombredelproyecto": "Estimación ultrasónica de parámetros elásticos y acústicos en bio-estructuras laminares relacionados a etapas tempranas de estados patológicos.",
+  {
+    "id": "p13_Uruguay",
+    "Nombredelproyecto": "Estimación ultrasónica de parámetros elásticos y acústicos en bio-estructuras laminares relacionados a etapas tempranas de estados patológicos",
     "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
     "Pais": "Uruguay",
+    "Tipo de proyecto": "En ejecución",
     "Sector": "Salud",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2027",
+    "Fechadeinicio": "S/N",
+    "Fechadetermino": "S/N",
     "status": "Ejecución",
     "Objetivo": "Caracterizar de manera no invasiva el estado de una pared arterial mediante lastécnicas elastográficas con el fin de contribuir al diagnóstico temprano y de bajo costo de enfermedades cardiovasculares.",
-    "Estados": ["Aguascalientes"],
-    "notas": "Monto asignado: 57,950 USD"  
-
-  },
-
-
-    {
-    "id": "p1_Alianza del Pacífico",
-    "Nombredelproyecto": "Participación en los mercados de contratación pública de los países de la Alianza del Pacífico ",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Alianza del Pacífico",
-    "Sector": "Comercio e industria ",
-    "Fechadeinicio": [""],
-    "Fechadetermino": [""],
-    "status": "Ejecución",
-    "Objetivo": "Acompañamiento técnico a empresas con potencial de participación en los mercados de contratación pública en los países de la AP.",
     "Estados": ["N/A"],
-    "notas": "Monto asignado: 120,000 USD"  
- 
-  },
-
-
-    {
-    "id": "p2_Alianza del Pacífico",
-    "Nombredelproyecto": "Fortalecimiento de competencias didácticas digitales de los docentes y directivos de la Educación Básica ",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Alianza del Pacífico",
-    "Sector": "Educación",
-    "Fechadeinicio": [""],
-    "Fechadetermino": [""],
-    "status": "Ejecución",
-    "Objetivo": "Compartir las buena prácticas e intercambio de experiencias exitosas en Chile, Colombia México y Perú enfocada a los docentes y directivos de eduación básica.",
-    "Estados": ["N/A"],
-    "notas": "Monto asignado: 58,500 USD"     
-
- },
-
-
-    {
-    "id": "p3_Alianza del Pacífico",
-    "Nombredelproyecto": "Directrices de la OCDE para Empresas Multinacionales en los países de la Alianza del Pacífico ",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Alianza del Pacífico",
-    "Sector": "Medio ambiente, Desarrollo social",
-    "Fechadeinicio": [""],
-    "Fechadetermino": [""],
-    "status": "Ejecución",
-    "Objetivo": "Experiencias y mejores prácticas e Implementación de las Líneas estratégicas de la OCDE en materia ambiental y derechos humanos.",
-    "Estados": ["N/A"],
-    "notas": "Monto asignado: 120,000 USD"  
- 
-  },
-
-
-    {
-    "id": "p4_Alianza del Pacífico",
-    "Nombredelproyecto": "Estudio sobre los efectos de la Pandemia por COVID-19 ",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Alianza del Pacífico",
-    "Sector": "Desarrollo social",
-    "Fechadeinicio": [""],
-    "Fechadetermino": [""],
-    "status": "Ejecución",
-    "Objetivo": "Conocer el impacto de la pandemia en el crecimiento económico, las brechas de género, y en la pobreza multidimensional en los países miembros de la Alianza del Pacífico.",
-    "Estados": ["N/A"],
-    "notas": "Monto asignado: 60,000 USD"   
-
- },
-
-
-    {
-    "id": "p5_Alianza del Pacífico",
-    "Nombredelproyecto": "Mejora la calidad regulatoria de los países miembros de la Alianza del Pacífico.",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Alianza del Pacífico",
-    "Sector": "Gobernabilidad",
-    "Fechadeinicio": [""],
-    "Fechadetermino": [""],
-    "status": "Ejecución",
-    "Objetivo": "Fortalecimiento de las capacidades de las entidades nacionales en calidad regulatoria de los países miembros de la Alianza del Pacífico.",
-    "Estados": ["N/A"],
-    "notas": "Monto asignado: 122,600 USD"  
-
-  },
-
-
-    {
-    "id": "p6_Alianza del Pacífico",
-    "Nombredelproyecto": "Participación de mujeres rurales e indígenas en mercados internacionales ",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Alianza del Pacífico",
-    "Sector": "Género",
-    "Fechadeinicio": [""],
-    "Fechadetermino": [""],
-    "status": "Ejecución",
-    "Objetivo": "Elaboración de un manual para facilitar la participación de mujeres rurales e indígenas de los cuatro países de la AP en mercados internacionales.",
-    "Estados": ["N/A"],
-    "notas": "Monto asignado: 70,000 USD"   
-
- },
-
-
-    {
-    "id": "p7_Alianza del Pacífico",
-    "Nombredelproyecto": "Fortalecimiento de las prácticas de pesca y acuicultura artesanal de la Alianza del Pacífico.",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Alianza del Pacífico",
-    "Sector": "Agropecuario, Comercio , Industria , Género",
-    "Fechadeinicio": [""],
-    "Fechadetermino": [""],
-    "status": "Ejecución",
-    "Objetivo": "Potenciar la comercialización de productos de la pesca y acuicultura artesanal, con énfasis en el empoderamiento económico de la mujer.",
-    "Estados": ["N/A"],
-    "notas": "Monto asignado: 120,000 USD"  
-
- },
-
-
-    {
-    "id": "p8_Alianza del Pacífico",
-    "Nombredelproyecto": "Voluntariado Juvenil AP 2025.",
-    "Continente": "Fondos Conjuntos de Cooperación Sur-Sur",
-    "Pais": "Alianza del Pacífico",
-    "Sector": "Desarrollo social",
-    "Fechadeinicio": [""],
-    "Fechadetermino": [""],
-    "status": "Ejecución",
-    "Objetivo": "Promover acciones de integración de las juventudes, enfocadas a la reconstrucción del tejido social de comunidades y poblaciones principalmente rurales de los cuatro países de la AP..",
-    "Estados": ["N/A"],
-    "notas": "Monto asignado: 330,000 USD" 
-
-},
-
-
-  {
-    "id": "p1_Canada",
-    "Nombredelproyecto": "Producción de hidrolizados de proteína de frijol común con potencial hipoglucemiante por medio de tecnologías de membrana.",
-    "Continente": "América del Norte",
-    "Pais": "Canadá",
-    "Sector": "Salud",
-    "Fechadeinicio": "2023",
-    "Fechadetermino": "2025",
-    "status": "Finalizado",
-    "Objetivo": "Generar un hidrolizado de proteína de frijol común a través de tecnología de membrana, para formar una bebida funcional para personas con diabetes, con el objetivo de disminuir sus niveles de glucosa.",
-    "Estados": ["N/A"],
-    "notas": "Instituciones: Centro de Investigación y Asistencia en Tecnología y Diseño del Estado de Jalisco, Universidad Laval"
-
-  },
-
-
-  {
-    "id": "p2_Canada",
-    "Nombredelproyecto": "Prevenir los problemas de salud mental asociados al trabajo y al mejoramiento de la productividad.",
-    "Continente": "América del Norte",
-    "Pais": "Canadá",
-    "Sector": "Salud",
-    "Fechadeinicio": "2023",
-    "Fechadetermino": "2025",
-    "status": "Finalizado",
-    "Objetivo": "A través de la herramienta quebequense QSBT (Questionnaire sur la Santé et le Bien-être au Travail), se estudiarán las condiciones de trabajo en México, para medir, predecir y determinar las consecuencias de Factores de Riesgo Psicosocial (RPS) como el acoso y la violencia laboral. Utilizando datos masivos para mapear y evaluar los RPS, y haciendo uso de la realidad virtual, se elaborará un plan de acción con enfoque terapéutico, para evaluar y reducir la angustia, contribuyendo así a la prevención de problemas de salud mental y al mejoramiento de la productividad.",
-    "Estados": ["N/A"],
-    "notas": "Instituciones: Happinss Mexico S de RL de CV,  Universidad Laval"
-
-  },
-
-
-  {
-    "id": "p3_Canada",
-    "Nombredelproyecto": "Investigaciones Raman in situ para mejorar la resistencia a la fatiga de sistemas de almacenamiento de energía de iones de litio.",
-    "Continente": "América del Norte",
-    "Pais": "Canadá",
-    "Sector": "Ciencia Tecnología e Innovación",
-    "Fechadeinicio": "2023",
-    "Fechadetermino": "2025",
-    "status": "Finalizado",
-    "Objetivo": "Diseñar una metodología de caracterización electroquímica, física y química in situ de sistemas de almacenamiento de energía. Dicha metodología permitirá monitorear la evolución de la estructura, fase y propiedades microestructurales de componentes internos (cátodo, ánodo, electrolito en estado sólido) de sistemas de almacenamiento de energía en condiciones realistas de operación, con la finalidad de generar el conocimiento necesario para comprender mejor los mecanismos de falla en los dispositivos de almacenamiento de energía.",
-    "Estados": ["N/A"],
-    "notas": "Instituciones: Centro de Investigaciones en Óptica (CIO-CONAHCYT), Institut National de la Recherche Scientifique (INRS)- Énergie, Matériaux et Télécommunications(EMT)"
-
-  }, 
-
-  {
-    "id": "p4_Canada",
-    "Nombredelproyecto": "Programa de creación de capacidades y transferencia tecnológica para la sostenibilidad",
-    "Continente": "América del Norte",
-    "Pais": "Canadá",
-    "Sector": "Ciencia Tecnología e Innovación",
-    "Fechadeinicio": "2023",
-    "Fechadetermino": "2025",
-    "status": "Finalizado",
-    "Objetivo": "Desarrollo e implementación de un programa de creación y fortalecimiento de capacidades dirigido al sector forestal mexicano que gira alrededor de una plataforma de modelación SpaDes (Spatial Discrete Event Simulation; https://SpaDES.predictiveecology.org/). De igual manera se busca formalizar el establecimiento de un grupo de colaboración multisectorial con énfasis en la participación de mujeres, diseñar de manera colaborativa el enfoque de creación y fortalecimiento de capacidades, determinando los alcances específicos de los Objetivos de Desarrollo Sostenible, y diseñar e implementar capacitaciones, talleres y conferencias relacionadas con el uso de la plataforma y la aplicación de herramientas analíticas.",
-    "Estados": ["N/A"],
-    "notas": "Instituciones: Instituto de Ecología UNAM, Université Laval"
-
-  },
-
-  {
-    "id": "p5_Canada",
-    "Nombredelproyecto": "Modelado y simulación de un lecho fluidizado calentado por microondas para la síntesis de amoniaco.",
-    "Continente": "América del Norte",
-    "Pais": "Canadá",
-    "Sector": "Ciencia Tecnología e Innovación",
-    "Fechadeinicio": "2023",
-    "Fechadetermino": "2025",
-    "status": "Finalizado",
-    "Objetivo": "Mediante el proceso Haber Bosch, la producción del amoniaco a nivel global genera un 1.4% de CO2 y consume el 1% de la energía mundial. El objetivo de este proyecto es incrementar la producción de amoniaco, electrificando el proceso mediante tecnología de microondas; en específico, modelar y simular a partir de datos de laboratorio el reactor fluidizado, calentado por microondas, permitiendo el uso de la electricidad como fuente de energía. Las emisiones de gases de efecto invernadero serían menores y el proceso consumiría menos energía en comparación con el proceso Haber-Bosch, resultando en un proceso más selectivo y a presión ambiente.",
-    "Estados": ["N/A"],
-    "notas": "Intituciones: Instituto de Ciencias Aplicadas y Tecnología de la UNAM, Escuela Politécnica de Montreal "
-
-  },
-
-  {
-    "id": "p6_Canada",
-    "Nombredelproyecto": "Amplificación de la Fluorescencia de los Puntos Cuánticos de Carbono mediante Resonancia Plasmónica",
-    "Continente": "América del Norte",
-    "Pais": "Canadá",
-    "Sector": "Ciencia Tecnología e Innovación",
-    "Fechadeinicio": "2023",
-    "Fechadetermino": "2025",
-    "status": "Finalizado",
-    "Objetivo": "Este proyecto propone la síntesis verde de puntos cuánticos de carbono (CQDs) y su acoplamiento plasmónico con nanopartículas metálicas, utilizando microscopía avanzada en 2D y 3D para su caracterización optoelectrónica. Los datos microscópicos contribuirán a la realización de simulaciones electro-físicas, facilitando la comprensión y predicción de las propiedades de nuevos materiales sin necesidad de realizar síntesis adicional. Estos avances en la síntesis y caracterización representan un paso crucial hacia la explotación del potencial de los CQDs,  marcando así un progreso significativo hacia la sostenibilidad.",
-    "Estados": ["N/A"],
-    "notas": "Instituciones: Universidad Autónoma de Nuevo León (UANL), Universidad de McGill"
-
-  },
-
-  {
-    "id": "p7_Canada",
-    "Nombredelproyecto": "Funcionalización de tintas conductoras para electrónica impresa",
-    "Continente": "América del Norte",
-    "Pais": "Canadá",
-    "Sector": "Ciencia Tecnología e Innovación",
-    "Fechadeinicio": "2023",
-    "Fechadetermino": "2025",
-    "status": "Finalizado",
-    "Objetivo": "Mediante el desarrollo de nuevos métodos de síntesis, amigables con el medio ambiente, se integrarán nanopartículas de plata en tintas comerciales utilizadas en la fabricación impresa de diodos, transistores y otros componentes electrónicos. Los nanomateriales generados, serán evaluados para determinar las propiedades que confiere la plata, así como el beneficio que se tendría en componentes utilizados en microelectrónica, óptica y fotónica.",
-    "Estados": ["N/A"],
-    "notas": "Instituciones: Benemérita Universidad Autónoma de Puebla, Institut national de la recherche scientifique (INRS)  - Centre : Énergie, Matériaux et Télécommunications"
-
-  },
-
-  {
-    "id": "p8_Canada",
-    "Nombredelproyecto": "Materiales Multifuncionales para Aplicación en Energía",
-    "Continente": "América del Norte",
-    "Pais": "Canadá",
-    "Sector": "Ciencia Tecnología e Innovación",
-    "Fechadeinicio": "2023",
-    "Fechadetermino": "2025",
-    "status": "Finalizado",
-    "Objetivo": "Desarrollar ánodos con nanoestructuras de carbono para baterías de litio, y probar su rendimiento electroquímico en términos de capacidades energéticas para 2000 ciclos de carga-descarga y caracterizar la evolución microestructural ex situ mediante microscopía electrónica.",
-    "Estados": ["N/A"],
-    "notas": "Instituciones: Tecnológico Nacional de México, Universidad McGill"
-  },
-
-
-  {
-    "id": "p1_EUA",
-    "Nombredelproyecto": "Salvando el hábitat crítico de hibernación de la mariposa Monarca migratoria en el centro de México",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Protección Ambiental",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2025",
-    "status": "Finalizado",
-    "Objetivo": "Plantar 100,000 oyameles (Abies religiosa) dentro de la Reserva de la Biosfera de la Mariposa Monarca e instalar jardines para especies polinizadoras en la zona de amortiguamiento de dicha Reserva.",
-    "Estados": ["Michoacán"],
-    "notas": "Instituciones: Butterfly Pavilion,CONANP, Consulmex Denver, AMEXCID,SEMARNAT"
-  },
-
-
-  {
-    "id": "p2_EUA",
-    "Nombredelproyecto": "Intervención en la Escuela Secundaria Técnica No. 68, Colonia Renacimiento, Acapulco, Guerrero.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Educación",
-    "Fechadeinicio": "2026",
-    "Fechadetermino": "2026",
-    "status": "Planeación",
-    "Objetivo": "Mejorar las condiciones físicas y educativas del plantel para ampliar las oportunidades de desarrollo de su comunidad estudiantil y fomentar la participación social.",
-    "Estados": ["Guerrero"],
-    "notas": "Comando Norte-SEGOB-AMEXCID. Proyecto de costo mayor, aprobado dentro del proyecto --- Mejoramiento de la infraestructura educativa de escuelas de educación básica en zonas rurales del norte y sureste de México --- del INIFED. En espera de asignación de recursos para su ejecución."
-  },
-
-
-  {
-    "id": "p3_EUA",
-    "Nombredelproyecto": "Fortalecimiento de los programas y acciones de atención a personas con discapacidad del SNDIF",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2026",
-    "status": "Ejecución",
-    "Objetivo": "Provisión de sillas de ruedas y camas hospitalarias como parte del programa de Asistencia Social del Sistema Nacional para el Desarrollo Integral de la Familia (SNDIF), en beneficio de la población con discapacidad, sujeta de asistencia social y con necesidades de apoyos funcionales para su movilidad.",
-    "Estados": ["Ciudad de México", "Chiapas", "Estado de México", "Oaxaca", "Veracruz" ],
-    "notas": "Comando Norte-SNDIF.Proyecto de costo menor. Insumos entregados al SNDIF que se encuentran en proceso de distribución estatal."
-  },
-
-
-  {
-    "id": "p4_EUA",
-    "Nombredelproyecto": "Fortalecimiento de campañas móviles de salud para la detección oportuna de cáncer y otras enfermedades en localidades de difícil acceso del municipio de Teapa, Tabasco.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2026",
-    "status": "Ejecución",
-    "Objetivo": "Provisión de dos equipos ecógrafos portátiles para el fortalecimiento de campañas móviles de salud, con el objetivo de integrar servicios de detección temprana de enfermedades como cáncer cervicouterino, cáncer de mama, infecciones y otros padecimientos prevenibles o tratables mediante diagnóstico oportuno y atención primaria adecuada.",
-    "Estados": ["Tabasco"],
-    "notas": "Comando Norte- SNDIF. Proyecto de costo menor. Insumos entregados al SNDIF que se encuentran en proceso de distribución estatal."
-  },
-
-
-  {
-    "id": "p5_EUA",
-    "Nombredelproyecto": "Fortalecimiento de los programas y acciones del SNDIF para la atención de personas en situación de emergencia por bajas temperaturas durante la temporada de frío.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2026",
-    "status": "Ejecución",
-    "Objetivo": "Provisión de insumos básicos (colchonetas y cobijas) para albergues temporales y hogares en coordinación con Sistemas DIF y gobiernos Federal, Estatal y Municipal.",
-    "Estados": ["Tlaxcala", "Hidalgo", "Estado de México", "Puebla", "Oaxaca"],
-    "notas": "Comando Norte-SNDIF. Proyecto de costo menor. Insumos entregados al SNDIF que se encuentran en proceso de distribución estatal."
-  },
-
-
-  {
-    "id": "p6_EUA",
-    "Nombredelproyecto": "Fortalecimiento de los programas y acciones del SNDIF para la atención de personas en situación de emergencia por huracanes y fenómenos meteorológicos extremos.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2026",
-    "status": "Ejecución",
-    "Objetivo": "Provisión de insumos para refugios (colchonetas, sábanas), herramientas para brigadas de rescate y equipo de protección personal para la atención de comunidades afectadas, a cargo del SNDIF en corrdinación con los tres órdenes de Gobierno Federal, Estatal y Municipal.",
-    "Estados": ["Colima", "Guerrero", "Chiapas", "Oaxaca", "Quintana Roo", "Yucatán", "Campeche", "Tabasco", "Veracruz"],
-    "notas": "Comando Norte-SNDIF. Proyecto de costo menor. Insumos entregados al SNDIF que se encuentran en proceso de distribución estatal."
-  },
-
-
-  {
-    "id": "p7_EUA",
-    "Nombredelproyecto": "Adquisición de apoyos funcionales para niñas, niños y adolescentes con discapacidad musculoesquelética o neuromotora del Estado de Tlaxcala.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2026-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Adquisición de apoyos funcionales para niñas, niños y adolescentes con discapacidad musculoesquelética o neuromotora del Estado de Tlaxcala.",
-    "Estados": ["Tlaxcala"],
-    "notas": "Comando Norte-SNDIF. Proyecto de costo menor en espera de dictamen de Comando Norte."
-  },
-
-
-  {
-    "id": "p8_EUA",
-    "Nombredelproyecto": "Rehabilitación del drenaje pluvial de la escuela primaria ---René Juárez Cisneros--- en Acapulco, Guerrero.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2026-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Rehabilitación del drenaje pluvial de la escuela primaria ---René Juárez Cisneros--- en Acapulco, Guerrero.",
-    "Estados": ["Guerrero"],
-    "notas": "Comando Norte-AMEXCID. Proyecto de costo menor en espera de dictamen de Comando Norte."
-  },
-
-
-  {
-    "id": "p9_EUA",
-    "Nombredelproyecto": "Proyecto conjunto para la restauración de la escuela primaria ---René Juárez Cisneros--- en Acapulco.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "2026-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Proyecto conjunto para la restauración de la escuela primaria ---René Juárez Cisneros--- en Acapulco.",
-    "Estados": ["Guerrero"],
-    "notas": "Comando Norte-AMEXCID. Proyecto de costo menor en espera de dictamen de Comando Norte."
-  },
-
-
-  {
-    "id": "p10_EUA",
-    "Nombredelproyecto": "Ampliación de la cobertura de atención integral brindada a adultos mayores, fortaleciendo el programa de día de los 4 Centros Gerontológicos del Sistema Nacional DIF, mediante equipamiento.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2026-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Provisión de equipos médicos, de laboratorio, audiovisuales, mobiliario y aparatos deportivos para: 1- Beneficiar mediante los servicios otorgados a las personas de los centros gerontológicos y personas de la comunidad aledañas, mejorando la calidad de la atención integral de las personas mayores. 2- Ampliar la capacidad del Programa de Día para atender a un mayor número de personas mayores de la comunidad aledaña, proporcionando atención médica, terapéutica y social para mejorar su calidad de vida. 3- Cubrir necesidades específicas como movilidad, deterioro cognitivo e interacción social para facilitar la integración de las personas mayores a sus actividades cotidianas.",
-    "Estados": ["Ciudad de México", "Morelos", "Oaxaca"],
-    "notas": "Comando Norte-SNDIF. Aprobado dentro del Proyecto Mayor denominado --- Mejorar el acceso a servicios de atención médica inclusivos y de calidad para niños, adultos y personas mayores en situación de vulnerabilidad y discapacidad en 21 comunidades. --- En espera de asignación de recursos para ejecución."
-  },
-
-
-  {
-    "id": "p11_EUA",
-    "Nombredelproyecto": "Ampliación del proyecto para el --- Fortalecimiento de los servicios de rehabilitación no hospitalaria para personas con discapacidad que viven en zonas de alta y muy alta marginación social y zonas de difícil acceso, mediante el acondicionamiento y equipamiento de 15 Unidades Básicas de Rehabilitación",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2026-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Provisión de equipo médico para que las Unidades Básicas de Rehabilitación fortalezcan sus servicios de rehabilitación integral no hospitalaria a fin de lograr la inclusión social y familiar de las personas con discapacidad o en riesgo potencial de presentarla en las poblaciones de alta y muy alta marginación, mediante su acondicionamiento y equipamiento.",
-    "Estados": ["Guerrero", "Chiapas", "Veracruz", "Hidalgo", "Campeche", "Tabasco", "Yucatán"],
-    "notas": "Comando Norte-SNDIF. Aprobado dentro del Proyecto Mayor denominado --- Mejorar el acceso a servicios de atención médica inclusivos y de calidad para niños, adultos y personas mayores en situación de vulnerabilidad y discapacidad en 21 comunidades. --- En espera de asignación de recursos para ejecución."
-  },
-
-
-  {
-    "id": "p12_EUA",
-    "Nombredelproyecto": "Fortalecimiento de los servicios ofrecidos en materia de rehabilitación a personas con discapacidad en los Centros de Rehabilitación del Sistema Nacional DIF, mediante el equipamiento para nuevas terapias y el reforzamiento de las existentes.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2026-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Equipamiento de los Centros de Rehabilitación para elevar la calidad en el servicio, aumentar el número de consultas, en prevención, detección, rehabilitación, proyectada en la incidencia a la inclusión educativa y laboral y la habilitación de la atención a personas con discapacidad.",
-    "Estados": ["Ciudad de México"],
-    "notas": "Comando Norte-SNDIF. Aprobado dentro del Proyecto Mayor denominado --- Mejorar el acceso a servicios de atención médica inclusivos y de calidad para niños, adultos y personas mayores en situación de vulnerabilidad y discapacidad en 21 comunidades. --- En espera de asignación de recursos para ejecución."
-  },
-
-
-  {
-    "id": "p13_EUA",
-    "Nombredelproyecto": "Fortalecimiento de la capacidad de cobertura de la Estrategia Integral de Asistencia Social Alimentaria y Desarrollo Comunitario (EIASADC) en localidades de alto y muy alto índice de marginación.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2026-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Provisión de materiales  y equipos, así como acondicionamiento de espacios e insumos para cultivo y crianza para la obtención de alimentos, a fin de fomentar el desarrollo comunitario para combatir la desnutrición, malnutrición y buscar una alternativa con la que las familias y comunidad puedan satisfacer la necesidad de contar con alimentos sanos para su consumo en una dieta balanceada y que puedan producirlos a bajos costos.",
-    "Estados": ["Sin específicar"],
-    "notas": "Comando Norte-SNDIF. Aprobado dentro del Proyecto Mayor denominado --- Mejorar el acceso a servicios de atención médica inclusivos y de calidad para niños, adultos y personas mayores en situación de vulnerabilidad y discapacidad en 21 comunidades. --- En espera de asignación de recursos para ejecución."
-  },
-
-
-  {
-    "id": "p14_EUA",
-    "Nombredelproyecto": "Fortalecimiento de los servicios del CNMAICDC Tlazocihualpilli para brindar actividades de superación personal como alternativas de vida, dirigidas a niñas, niños, adolescentes, jóvenes y población en general para hacer frente al contexto de violencia.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2026-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Provisión de mobiliario y equipo de electricidad, médico, deportivo, recreativo y de panadería, entre otros, a fin de incrementar el número de niñas, niños, adolescentes, jóvenes y comunidad en general, en condiciones de vulnerabilidad y rezago social, que hacen uso de los talleres y servicios del Centro Nacional Modelo de Atención, Investigación, Capacitación y Desarrollo Comunitario (CNMAICDC) Tlazocihualpilli como una alternativa real y cercana para alejarse de entornos familiares y sociales negativos, conflictivos y dañinos.",
-    "Estados": ["Ciudad de México"],
-    "notas": "Comando Norte-SNDIF. Aprobado dentro del Proyecto Mayor denominado --- Mejorar el acceso a servicios de atención médica inclusivos y de calidad para niños, adultos y personas mayores en situación de vulnerabilidad y discapacidad en 21 comunidades. --- En espera de asignación de recursos para ejecución."
-  },
-
-
-  {
-    "id": "p15_EUA",
-    "Nombredelproyecto": "Adecuación de Centros y Establecimientos para la atención de población en contexto de movilidad, o sujeta de asistencia social para impulsar su autosuficiencia en servicios energéticos, de saneamiento y agua potable, en áreas de alta marginación.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2026-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Que los Centros y Establecimientos para la atención de población en contextos de movilidad o sujeta a asistencia social cuenten con innovaciones tecnológicas que permitan el ahorro en gastos de energía y mejoramiento ambiental utilizando sistemas de saneamiento y agua potable, con el fin de mejorar la prestación de servicios.",
-    "Estados": ["Campeche", "Chiapas", "Veracruz", "Oaxaca", "Tabasco", "Chihuahua", "Coahuila", "Sonora", "Baja California"],
-    "notas": "Comando Norte-SNDIF. Aprobado como parte del Proyecto Mayor denominado --- Mejorar la eficiencia energética, abordar la escasez de energía y mejorar los servicios esenciales como el sanemiento y el acceso al agua potable en 10 localidades prioritarias. --- En espera de asignación de recursos para ejecución."
-  },
-
-
-  {
-    "id": "p16_EUA",
-    "Nombredelproyecto": "Reequipamiento de 20 Unidades Básicas del Estado de Tlaxcala.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2026-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Fortalecer la calidad de la atención en las Unidades Básicas de Rehabilitación (UBR) del estado de Tlaxcala, a través de la adquisición de equipo terapéutico de alta tecnología que permita mejorar las condiciones en la prestación de los servicios dirigidos a la población con discapacidad temporal o permanente garantizando su accesibilidad, e inclusión con goce de sus derechos, en un marco de respeto e igualdad de oportunidades",
-    "Estados": ["Tlaxcala"],
-    "notas": "Comando Norte-SNDIF. Aprobado dentro del Proyecto Mayor denominado --- Mejorar el acceso a servicios de atención médica inclusivos y de calidad para niños, adultos y personas mayores en situación de vulnerabilidad y discapacidad en 21 comunidades. --- En espera de asignación de recursos para ejecución."
-  },
-
-
-  {
-    "id": "p17_EUA",
-    "Nombredelproyecto": "Mejoramiento de la infraestructura educativa de escuelas de educación básica en zonas rurales del norte y sureste de México",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2026-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Mejorar las condiciones de infraestructura de planteles educativos del norte y sureste de México.brindando espacios de calidad y dotando de mobiliario y equipo, acorde a las necesidades de las comunidades escolares.",
-    "Estados": ["Baja California", "Chihuahua", "Sonora", "Coahuila", "Nuevo León", "Chiapas", "Oaxaca", "Quintana Roo", "Tabasco", "Yucatán"],
-    "notas": "Comando Norte-INIFED. Proyecto Mayor. En espera de asignación de recursos para ejecución."
-  },
-
-
-  {
-    "id": "p18_EUA",
-    "Nombredelproyecto": "Mejoramiento de la infraestructura educativa de escuelas primarias y secundarias en zonas rurales del sur-sureste de México",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2026",
-    "Fechadetermino": "2026",
-    "status": "Ejecución",
-    "Objetivo": "Mejorar las condiciones de infraestructura de 16 planteles educativos del sur-sureste de México brindando espacios de calidad y dotando de mobiliario y equipo, acorde a las necesidades de las comunidades escolares.",
-    "Estados": ["Veracruz", "Chiapas", "Yucatán", "Oaxaca"],
-    "notas": "Comando Norte-INIFED. Proyecto Mayor aprobado con recursos para ejecución."
-  },
-
-
-  {
-    "id": "p19_EUA",
-    "Nombredelproyecto": "Desarrollo Institucional de la Escuela Nacional de Protección Civil",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2022",
-    "Fechadetermino": "2026-tentativo",
-    "status": "Ejecución",
-    "Objetivo": "Construcción el nuevo edificio de la Escuela Nacional de Protección Civil (ENAPROC) del Centro Nacional para la Prevención de Desastres (CENAPRED). ",
-    "Estados": ["Ciudad de México"],
-    "notas": "Comando Norte-CENAPRED"
-  },
-
-
-  {
-    "id": "p20_EUA",
-    "Nombredelproyecto": "Equipamiento humanitario y mantenimiento menor en ESG No. 8, colonia Renacimiento, Acapulco.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2027-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Fortalecer las condiciones mínimas de seguridad, saneamiento y respuesta ante emergencias en una instalación pública ubicada en la colonia Renacimiento, Acapulco, Guerrero, mediante equipamiento humanitario básico y mantenimiento menor. La intervención contempla botiquines reabastecibles y equipo médico básico tipo consultorio, insumos para atención de lesiones, golpes de calor y deshidratación, equipamiento de protección civil y contra incendios, señalización de evacuación, comunicación básica para emergencias, insumos para agua potable e higiene, herramientas y equipos para desazolve de drenajes y manejo de agua acumulada tras eventos hidrometeorológicos, e instalación de dispositivos de alerta sísmica. Se incluye pintura interior/exterior y señalización pintada",
-    "Estados": ["Guerrero"],
-    "notas": "Comando Norte-SEGOB. Proyecto de costo menor"
-  },
-
-
-  {
-    "id": "p21_EUA",
-    "Nombredelproyecto": "Equipamiento humanitario y mantenimiento menor en ESG No. 49, colonia Renacimiento, Acapulco.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2027-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Fortalecer las condiciones mínimas de seguridad, saneamiento y respuesta ante emergencias en una instalación pública ubicada en la colonia Renacimiento, Acapulco, Guerrero, mediante equipamiento humanitario básico y mantenimiento menor. La intervención contempla botiquines reabastecibles y equipo médico básico tipo consultorio, insumos para atención de lesiones, golpes de calor y deshidratación, equipamiento de protección civil y contra incendios, señalización de evacuación, comunicación básica para emergencias, insumos para agua potable e higiene, herramientas y equipos para desazolve de drenajes y manejo de agua acumulada tras eventos hidrometeorológicos, e instalación de dispositivos de alerta sísmica. Se incluye pintura interior/exterior y señalización pintada.",
-    "Estados": ["Guerrero"],
-    "notas": "Comando Norte-SEGOB. Proyecto de costo menor"
-  },
-
-
-  {
-    "id": "p22_EUA",
-    "Nombredelproyecto": "Equipamiento humanitario y mantenimiento menor en EST Emiliano Zapata, colonia Renacimiento, Acapulco.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2027-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Fortalecer las condiciones mínimas de seguridad, saneamiento y respuesta ante emergencias en una instalación pública ubicada en la colonia Renacimiento, Acapulco, Guerrero, mediante equipamiento humanitario básico y mantenimiento menor. La intervención contempla botiquines reabastecibles y equipo médico básico tipo consultorio, insumos para atención de lesiones, golpes de calor y deshidratación, equipamiento de protección civil y contra incendios, señalización de evacuación, comunicación básica para emergencias, insumos para agua potable e higiene, herramientas y equipos para desazolve de drenajes y manejo de agua acumulada tras eventos hidrometeorológicos, e instalación de dispositivos de alerta sísmica. Se incluye pintura interior/exterior y señalización pintada",
-    "Estados": ["Guerrero"],
-    "notas": "Comando Norte-SEGOB. Proyecto de costo menor"
-  },
-
-
-  {
-    "id": "p23_EUA",
-    "Nombredelproyecto": "Consolidación y mejora de los servicios de rehabilitación integral para la atención de personas con discapacidad y condiciones del neurodesarrollo.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2027-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Provisión de equipamiento especializado y herramientas terapéuticas que permitan la incorporación de nuevas intervenciones y el fortalecimiento de las ya existentes, favoreciendo una atención integral en las áreas física, cognitiva, sensorial y de comunicación.",
-    "Estados": ["Sin específicar"],
-    "notas": "Comando Norte-SNDIF. Proyecto de costo mayor"
-  },
-
-
-  {
-    "id": "p24_EUA",
-    "Nombredelproyecto": "Ampliación del acceso a los servicios de salud y asistencia social orientados a la detección temprana de enfermedades en población vulnerable.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2027-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Incorporación de equipamiento especializado para el fortalecimiento de los servicios de detección temprana de enfermedades que requieren atención como: cáncer de próstata, cervicouterino, de mama, infecciones y otros padecimientos que pueden ser identificados oportunamente, a fin de favorecer su atención en etapas iniciales.",
-    "Estados": ["Sin específicar"],
-    "notas": "Comando Norte-SNDIF. Proyecto de costo mayor"
-  },
-
-
-  {
-    "id": "p25_EUA",
-    "Nombredelproyecto": "Fortalecimiento en el cuidado y calidad de vida de personas con discapacidad en el hogar",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2027-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Fortalecimiento del cuidado y la movilidad en el hogar para personas con discapacidad, mediante el acceso a apoyos funcionales que faciliten su autonomía y contribuyan a reducir la carga de cuidado en sus familias.",
-    "Estados": ["Estado de México", "Chiapas", "Oaxaca"],
-    "notas": "Comando Norte-SNDIF. Proyecto de costo menor"
-  },
-
-
-  {
-    "id": "p26_EUA",
-    "Nombredelproyecto": "Protección de la salud de personas vulnerables ante bajas temperaturas en zonas serranas del país.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2027-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Fortalecimiento de acciones preventivas, facilitando el acceso a insumos básicos de abrigo como colchonetas y cobijas, que mejoren las condiciones de resguardo de la población durante la temporada invernal.",
-    "Estados": ["Sin específicar"],
-    "notas": "Comando Norte-SNDIF. Proyecto de costo menor"
-  },
-
-
-  {
-    "id": "p27_EUA",
-    "Nombredelproyecto": "Acceso oportuno a servicios y apoyos para personas con discapacidad",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2027-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Provisión de 5 kits de insumos para la emisión de la Credencial Nacional para Personas con Discapacidad, para el fortalecimiento del proceso de credencialización, permitiendo que más personas con discapacidad obtengan su credencial de manera ágil, reduciendo los tiempos de espera en obtenerla y accedan oportunamente a servicios y apoyos fundamentales para su inclusión y calidad de vida.",
-    "Estados": ["Ciudad de México"],
-    "notas": "Comando Norte-SNDIF. Proyecto de costo menor"
-  },
-
-
-  {
-    "id": "p28_EUA",
-    "Nombredelproyecto": "Recuperación de bienes esenciales para personas afectadas por desastres naturales.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2027-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Provisión de insumos tales como herramientas manuales y eléctricas, así como accesorios y cosumibles para el fortalecimiento de acciones comunitarias orientadas a la rehabilitación y adecuación de bienes esenciales del hogar, aprovechando recursos disponibles y promoviendo la participación de la comunidad en el proceso de recuperación.",
-    "Estados": ["Sin específicar"],
-    "notas": "Comando Norte-SNDIF. Proyecto de costo menor"
-  },
-
-
-  {
-    "id": "p29_EUA",
-    "Nombredelproyecto": "Restablecimiento de condiciones básicas de vivienda para personas afectadas por desastres naturales.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2027-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Provisión de herramientas y equipo para el fortalecimiento de acciones comunitarias que faciliten la limpieza, rehabilitación básica y adecuación de viviendas afectadas, apoyando así el retorno seguro de las personas a sus hogares.",
-    "Estados": ["Sin específicar"],
-    "notas": "Comando Norte-SNDIF. Proyecto de costo menor"
-  },
-
-
-  {
-    "id": "p30_EUA",
-    "Nombredelproyecto": "Acceso a servicios de diagnóstico auditivo para personas en contexto de vulnerabilidad.",
-    "Continente": "América del Norte",
-    "Pais": "Estados Unidos",
-    "Sector": "Asistencia Humanitaria",
-    "Fechadeinicio": "2027-tentativo",
-    "Fechadetermino": "2027-tentativo",
-    "status": "Planeación",
-    "Objetivo": "Provisión de equipos de audiometría e instalación de una sala de audiometría con un equipo Audiómetro, para el f.ortalecimiento de los servicios de diagnóstico auditivo, favoreciendo la detección temprana en Centros y Unidades Básicas de Rehabilitación, facilitando que más personas puedan acceder a una evaluación oportuna y, a partir de ello, a servicios de atención, rehabilitación y apoyos adecuados a sus necesidades que contribuyan a mejorar la calidad de vida, la comunicación y la inclusión social.",
-    "Estados": ["Sin específicar"],
-    "notas": "Comando Norte-SNDIF. Proyecto de costo menor"
-  },
-
-    {
-    "id": "p1_Japón",
-     "Nombredelproyecto": "Proyecto de Investigación Conjunta sobre Reducción del Riesgo de Desastres Compuestos Asociados a Grandes Terremotos y Tsunamis.",
-    "Continente": "Asia",
-    "Pais": "Japón",
-    "Tipo de proyecto": "Bilateral",
-    "Sector": "Seguridad, Protección Civil",
-    "Fechadeinicio": "nov-2024",
-    "Fechadetermino": "nov-2029",
-    "status": "Ejecución",
-    "Objetivo": "Desarrollada una metodología integral para evaluar el desastre compuesto ocasionado por terremoto y tsunami, en dos ciudades portuarias de importancia comercial como el puerto de Manzanillo en México y el puerto de Acajutla en El Salvador, para proponer medidas de reducción del riesgo de ingeniería, evacuación por tsunami y comunicación del riesgo.",
-    "Estados": ["Guerrero", "Oaxaca"],
-    "notas": "Este proyecto científico-tecnológico tiene un componente de participación trilateral El Salvador-Japón-México;    En abril de 2026 se realizó la segunda campaña oceanográfica frente a las costs de Oaxaca para la instalación de sensores sísmicos en el lecho marino; Dos funcionarios de SEMAR y un investogador de la Facultad de Ingeniería de la UNAM realizaron estancias en Japón  en junio de 2026 par conoer los mecanismos de ractivación inmediata de puertos japoneses en condiciones de afectaciones postsísmicas y de tsunamis."
-  },
-  {
-    "id": "p2_Japón",
-     "Nombredelproyecto": "Mejoramiento del nivel de servicios de aguas en el marco del Programa de Gestión Integral de Recursos Hídricos de la Ciudad de México.",
-    "Continente": "Asia",
-    "Pais": "Japón",
-    "Tipo de proyecto": "Bilateral",
-    "Sector": "Desarrollo Urbano, Recursos hídricos",
-    "Fechadeinicio": "2025",
-    "Fechadetermino": "No especificado",
-    "status": "Ejecución",
-    "Objetivo": "Mejorada la calidad de la gestión y los servicio de aguas enmarcado en el Programa de Gestión Integral de Recurso Hídricos de la Ciudad de México.",
-    "Estados": ["Ciudad de México"],
-    "notas": "El proyecto se ejecuta en marco de  cooperación descentralizada entre gobiernos locales de la Prefectura de Nagoya y el Gobierno de la Ciudad de Mexico, vía la Secretaría de  Gestión Integral del Agua de la Ciudad de México (SGIAGUA), la Secretaría de Gestión Integral de Riesgos y Protección Civil (SGIRPC)."
-  },
-  {
-    "id": "p3_Japón",
-     "Nombredelproyecto": "Proyecto  Fortalecimiento de Capacidades de Gestión Integrada de las Cuencas Hidrográficas en la Cuenca del Río Tula",
-    "Continente": "Asia",
-    "Pais": "Japón",
-    "Tipo de proyecto": "Bilateral",
-    "Sector": "Medio Ambiente, Recursos Hídricos",
-    "Fechadeinicio": "oct-2026",
-    "Fechadetermino": "oct-2029",
-    "status": "Planeación",
-    "Objetivo": "Establecido un marco para la implementación de medidas que permitan formular un ciclo del agua saludable y una buena gobernanza en la Cuenca del Río Tula.",
-    "Estados": ["Ciudad de México", "Hidalgo"],
-    "notas": "El 22 de mayo de 2026 se firmó la Minuta del Diseño detallado del proyecto, suscribieron autoridades de SEMARNAT-CONAGUA; JICA y DGPCIDCTEF"
-  },
-  {
-    "id": "p4_Japón",
-     "Nombredelproyecto": "Fortalecimiento de la industria automotriz, incluyendo los vehículos eléctricos, mediante el desarrollo de recursos humanos en el estado de Aguascalientes.",
-    "Continente": "Asia",
-    "Pais": "Japón",
-    "Tipo de proyecto": "Bilateral",
-    "Sector": "Asuntos Económicos, Industria",
-    "Fechadeinicio": "nov-2025",
-    "Fechadetermino": "nov-2027",
-    "status": "Ejecución",
-    "Objetivo": "Fortalecidas las capacidaes de gestión para el fomento de la industria automotríz de los fncionarios de la Secretaría de Desarrollo Económico, Ciencia y Tecnología de Aguascaliente",
-    "Estados": ["Aguascalientes"],
-    "notas": "Once funcionrios del estdo de Aguascalientes realizaron estancias cortas de entrenamiento en Japón a fines de 2025"
-  },
-  {
-    "id": "p5_Japón",
-     "Nombredelproyecto": "Fortalecimiento del Ecosistema de Startup e Innovación en México",
-    "Continente": "Asia",
-    "Pais": "Japón",
-    "Tipo de proyecto": "Bilateral",
-    "Sector": "Asuntos Económicos, Industria",
-    "Fechadeinicio": "oct-2025",
-    "Fechadetermino": "oct-2026",
-    "status": "Ejecución",
-    "Objetivo": "Desarrollados los mecanismos de coordinacion de la estrategia de fomento de startup en México",
-    "Estados": ["Jalisco", "Guanajuato", "Oaxaca"],
-    "notas": "Un experto de largo plazo de la JICA asesora a las áreas responsables del desarrollo empresarial en la SECON"
-  },
-  {
-    "id": "p6_Japón",
-     "Nombredelproyecto": "Asesoría en Procesos de Producción Sustentable de Recursos Pesqueros",
-    "Continente": "Asia",
-    "Pais": "Japón",
-    "Tipo de proyecto": "Bilateral",
-    "Sector": "Agricultura, Recursos Pesqueros",
-    "Fechadeinicio": "may-2026",
-    "Fechadetermino": "may-2028",
-    "status": "Ejecución",
-    "Objetivo": "Desarrolladas las capacidades técnicas de pescadores campechanos para una explotación sustentable y una producción diversificada de productos pesqueros marinos, en el estado de Campeche.",
-    "Estados": ["Campeche"],
-    "notas": "Es ejecutado por la Comisión de Pesca del Estado de Campeche, en el marco del Programa Voluntarios para la Cooperación en Ultramar de JICA"
-  },
-  {
-    "id": "p7_Japón",
-     "Nombredelproyecto": "Asesoría en Mercadotecnia para el Área de Planeación, Evaluación y Control, para el fortalecimiento de capacidades en fomento de la producción y comercialización de artesanías.",
-    "Continente": "Asia",
-    "Pais": "Japón",
-    "Tipo de proyecto": "Bilateral",
-    "Sector": "Asuntos Económicos, Cultura",
-    "Fechadeinicio": "may-2026",
-    "Fechadetermino": "may-2028",
-    "status": "Ejecución",
-    "Objetivo": "Ampliada la estrategia de fomento de la producción y comercialización de artesanías de pequeños artesanos en el estado de Campeche.",
-    "Estados": ["Campeche"],
-    "notas": "Es ejecutado en el Instituto Estatal para el Fomento de las Actividades Artesanales en Campeche (INEFAAC), dentro del Programa Voluntarios para la Cooperación en Ultramar de JICA"
-  },
-    {
-    "id": "p8_Japón",
-     "Nombredelproyecto": "Asesoría Técnológica y Desarrollo de Equipos Académicos en el Área de Electrónica y Control. De la Universidad Aeronáutica de Querétaro (UNAQ)",
-    "Continente": "Asia",
-    "Pais": "Japón",
-    "Tipo de proyecto": "Bilateral",
-    "Sector": "Ciencia Tecnología e Innovación",
-    "Fechadeinicio": "may-2026",
-    "Fechadetermino": "may-2028",
-    "status": "Ejecución",
-    "Objetivo": "Implementados los programas de capacitación en materia de: electrónica de potencia; uso de semiconductores, especialmente en tecnología SiC y GaN; 2. Diseño, simulaci'on y construcción de filtros y drivers",
-    "Estados": ["Querétaro"],
-    "notas": "Es ejecutado por la Universidad Aeronáutica de Querétaro (UNAQ) con la participación del Programa de Voluntarios JICA"
-  },
-      {
-    "id": "p9_Japón",
-     "Nombredelproyecto": "Asistente Técnica Externa en Gestión de la Vinculación Academia-Industria dela CONALEP del Estado de Aguascalientes.",
-    "Continente": "Asia",
-    "Pais": "Japón",
-    "Tipo de proyecto": "Bilateral",
-    "Sector": "Educación",
-    "Fechadeinicio": "may-2026",
-    "Fechadetermino": "may-2028",
-    "status": "Ejecución",
-    "Objetivo": "Ampliadas la  capacidades institucional del CONALEP-A, en materia de competencias técnicas de docentes y estudiantes para la vinculación con el sector productivo en Aguascalientes",
-    "Estados": ["Aguascalientes"],
-    "notas": "Ejecutado en el marco del Programa de Voluntarios de JICA"
-  },
-        {
-    "id": "p10_Japón",
-     "Nombredelproyecto": "Asesoría e investigación en aplicabilidad de tecnologías avanzadas en prótesis micro-eléctricas del Laboratorio de Electrrónica de la Escuela Superior de Ingeniería Mecánica y Eléctrica, plantel Culhuacán del Instituto Politécnico Nacional.",
-    "Continente": "Asia",
-    "Pais": "Japón",
-    "Tipo de proyecto": "Bilateral",
-    "Sector": "Ciencia Tecnología e Innovación",
-    "Fechadeinicio": "may-2026",
-    "Fechadetermino": "may-2028",
-    "status": "Ejecución",
-    "Objetivo": "Innovados los productos programados en materia de aplicabilidad de tecnologías avanzadas en prótesis micro-eléctricas de la Escuela Superior de Ingeniería Mecánica y Eléctrica, plantel Culhuacán del Instituto Politécnico Naciona",
-    "Estados": ["Ciudad de México"],
-    "notas": "Partiicpan dos Voluntarios de JICA en este proyecto de investigacion y desarrollo tecnológico"
-  },
-  {
-    "id": "p11_Japón",
-     "Nombredelproyecto": "Desarrollo comunitario y gestión para la conservación de la calidad de los  recursos hídricos  en el Municipio de Coatepec, Veracruz",
-    "Continente": "Asia",
-    "Pais": "Japón",
-    "Tipo de proyecto": "Bilateral",
-    "Sector": "Medio Ambiente, Agricultura",
-    "Fechadeinicio": "may-2026",
-    "Fechadetermino": "may-2028",
-    "status": "Ejecución",
-    "Objetivo": "Reactivada la participación de mujeres en el desarrollo de proyectos agroproductivos, y ampliada la participación social en la conservación de la calidad del agua en Coatepec, Veracruz.",
-    "Estados": ["Veracruz"],
-    "notas": "Dos voluntarios colaboran con el Municipoo de Coatepec, así como con la Unidad de Capacitación para el Desarrollo Rural, Campus Coatepec"
+    "notas": "$57,950 USD"
   }
-
-
 ]
-
 
