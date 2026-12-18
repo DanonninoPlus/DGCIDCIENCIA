@@ -125,7 +125,7 @@
     "fechaInicio": "10 de junio de 2026",
     "fechaFin": "15 de julio de 2026",
     "objetivo": "Implementar un Programa Internacional de Monitoreo Acústico pasivo (PAM) a largo plazo para evaluar la distribución y abundancia de cetáceos en todo el Golfo de México, usando grabadoras submarinas (HARPs), busca determinar si las variaciones poblacionales se deben a desplazamientos naturales o a impactos del derrame Deepwater Horizon. Esta información permitirá a México y EE. UU desarrollen modelos predictivos para la restauración y conservación efectiva de especies en peligro frente a estresores humanos.",
-    "estatus": "Trámite",
+    "estatus": "Finalizado",
     "instituciones": [
       "University of California, San Diego",
       "Instituto de Ciencias del Mar y Limnología UNAM",
@@ -154,7 +154,7 @@
     "fechaInicio": "15 de abril 2026",
     "fechaFin": "30 de junio de 2026",
     "objetivo": "Investigar cómo las variaciones en los niveles de oxígeno disuelto en el océano influyen en el secuestro y enterramiento de carbono orgánico en los sedimentos marinos profundos.",
-    "estatus": "En ejecución",
+    "estatus": "Finalizada",
     "instituciones": [
       "University of California Santa Barbara (UCSB)",
       "Universidad Autónoma de Baja California (UABC)"
@@ -168,7 +168,7 @@
     "fechaInicio": "1 de noviembre 2026",
     "fechaFin": "19 de diciembre de 2026",
     "objetivo": "Aclarar los mecanismos subyacentes que mantienen la diversidad de clados OMZ SAR11 y cuantificar la contribución relativa de distintos subclados OMZ SAR11 a la composición y el metabolismo de la comunidad a lo largo de los gradientes químicos OMZ.",
-    "estatus": "Trámite",
+    "estatus": "Cancelado",
     "instituciones": [
       "Universidad Estatal de Montana",
       "Centro de Investigación Científica y de Educación Superior de Ensenada (CICESE)",
