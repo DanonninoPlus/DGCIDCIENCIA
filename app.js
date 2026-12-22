@@ -1,4 +1,4 @@
-// app.js - Versión UI Mejorada (DG Cooperación) v12.0 mayo 2026 
+// app.js - Versión UI Mejorada (DG Cooperación) v15.2.0 diciembre 2026 
 
 const LS_KEY = "dg_proyectos_v2";
 
@@ -33,7 +33,6 @@ const projNotas = document.getElementById("projNotas");
 let proyectos = [];
 let normatecaDocs = [];
 let investigaciones = [];
-let capacitaciones = [];
 let acciones = [];
 
 const PAISES_CON_SUBTIPO = ["Japón", "Chile", "Estados Unidos", "Noruega"];
@@ -44,7 +43,7 @@ const tabCapacitaciones = document.getElementById("tabCapacitaciones");
 const tabInvestigacion = document.getElementById("tabInvestigacion");
 const gestionCapacitaciones = document.getElementById("gestionCapacitaciones");
 const gestionInvestigacion = document.getElementById("gestionInvestigacion");
-const capContainer = document.getElementById("capacitacionesList");
+
 
 /* ============================================================
    🔵 1. CARGA DE DATOS
@@ -88,18 +87,6 @@ async function loadInvestigacionFromJsonUrl() {
   }
 }
 
-async function loadCapacitacionesFromJsonUrl() {
-  try {
-    const url = "https://raw.githubusercontent.com/DanonninoPlus/DGCIDCIENCIA/main/capacitaciones.json";
-    const res = await fetch(url);
-    if (!res.ok) throw new Error("No se pudo cargar capacitaciones.json");
-    const data = await res.json();
-    return data || {};
-  } catch (err) {
-    console.warn("Error cargando Capacitaciones:", err);
-    return {};
-  }
-}
 
 async function loadAccionesFromJsonUrl() {
   try {
@@ -142,7 +129,6 @@ async function init() {
   }
   normatecaDocs = await loadnormatecaFromJsonUrl();
   investigaciones = await loadInvestigacionFromJsonUrl();
-  capacitaciones = await loadCapacitacionesFromJsonUrl();
   acciones = await loadAccionesFromJsonUrl();
     console.log(`✅ ${acciones.length} acciones cargadas.`);
 
@@ -1029,7 +1015,6 @@ function actualizarContadorCapacitaciones(visibles) {
    🔵 9. GESTIÓN - PERMISOS DE INVESTIGACIÓN
    ============================================================*/
 
-
 function renderInvestigacion() {
   const gestionInvestigacion = document.getElementById("gestionInvestigacion");
   if (!gestionInvestigacion) return;
@@ -1477,4 +1462,3 @@ function renderActionCard(a) {
 
 // Iniciar la aplicación
 init();
-
