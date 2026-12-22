@@ -1,68 +1,283 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DGCIDCIENCIA - Gestión de Proyectos</title>
-  
+
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-  
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap"
+    rel="stylesheet">
+
   <style>
-    .active-tab { border-bottom: 3px solid #4f46e5; color: #4f46e5; font-weight: 700; }
-    .diplomatic-shadow { box-shadow: 0 8px 24px rgba(22,40,57,0.06); }
-    .bg-surface { background-color: #f8f9fa; }
-    .bg-surface-container-low { background-color: #edeeef; }
-    .bg-surface-container-high { background-color: #e7e8e9; }
-    .bg-surface-container-lowest { background-color: #ffffff; }
-    .text-primary { color: #162839; }
-    .text-secondary { color: #4646d8; }
-    .text-outline { color: #74777d; }
-    .text-on-surface-variant { color: #43474c; }
-    .border-secondary\/10 { border-color: rgba(70,70,216,0.1); }
-    .bg-secondary-fixed { background-color: #e1e0ff; }
-    .bg-tertiary-fixed { background-color: #6dfad2; }
-    .rotate-180 { transform: rotate(180deg); }
-    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .active-tab {
+      border-bottom: 3px solid #4f46e5;
+      color: #4f46e5;
+      font-weight: 700;
+    }
+
+    .diplomatic-shadow {
+      box-shadow: 0 8px 24px rgba(22, 40, 57, 0.06);
+    }
+
+    .bg-surface {
+      background-color: #f8f9fa;
+    }
+
+    .bg-surface-container-low {
+      background-color: #edeeef;
+    }
+
+    .bg-surface-container-high {
+      background-color: #e7e8e9;
+    }
+
+    .bg-surface-container-lowest {
+      background-color: #ffffff;
+    }
+
+    .text-primary {
+      color: #162839;
+    }
+
+    .text-secondary {
+      color: #4646d8;
+    }
+
+    .text-outline {
+      color: #74777d;
+    }
+
+    .text-on-surface-variant {
+      color: #43474c;
+    }
+
+    .border-secondary\/10 {
+      border-color: rgba(70, 70, 216, 0.1);
+    }
+
+    .bg-secondary-fixed {
+      background-color: #e1e0ff;
+    }
+
+    .bg-tertiary-fixed {
+      background-color: #6dfad2;
+    }
+
+    .rotate-180 {
+      transform: rotate(180deg);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
 
 
 
     /* Estilos para el estatus en permisos de investigación */
-.estatus-badge {
-  display: inline-block;
-  padding: 0.2rem 0.6rem;
-  border-radius: 20px;
-  font-size: 0.7rem;
-  font-weight: bold;
-  background-color: #e2e8f0;
-  color: #1e293b;
-}
-.estatus-badge.Finalizado { background-color: #10b981; color: white; }
-.estatus-badge.Cancelado { background-color: #ef4444; color: white; }
-.estatus-badge.Autorizado { background-color: #3b82f6; color: white; }
-.estatus-badge.Trámite { background-color: #f59e0b; color: black; }
-.estatus-badge.En-ejecución { background-color: #8b5cf6; color: white; }
+    .estatus-badge {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: 20px;
+      font-size: 0.7rem;
+      font-weight: bold;
+      background-color: #e2e8f0;
+      color: #1e293b;
+    }
+
+    .estatus-badge.Finalizado {
+      background-color: #10b981;
+      color: white;
+    }
+
+    .estatus-badge.Cancelado {
+      background-color: #ef4444;
+      color: white;
+    }
+
+    .estatus-badge.Autorizado {
+      background-color: #3b82f6;
+      color: white;
+    }
+
+    .estatus-badge.Trámite {
+      background-color: #f59e0b;
+      color: black;
+    }
+
+    .estatus-badge.En-ejecución {
+      background-color: #8b5cf6;
+      color: white;
+    }
 
 
-    
+
+
+    /* ============================================================
+   CAPACITACIONES — Scope local (tokens M3 del diseño nuevo)
+   NO afecta al resto del portal
+   ============================================================ */
+    .cap-scope {
+      --cap-primary: #24389c;
+      --cap-primary-container: #3f51b5;
+      --cap-primary-fixed: #dee0ff;
+      --cap-primary-fixed-dim: #bac3ff;
+      --cap-on-primary: #ffffff;
+      --cap-on-primary-fixed: #00105c;
+      --cap-on-primary-fixed-variant: #293ca0;
+      --cap-secondary: #0061a4;
+      --cap-secondary-container: #33a0fd;
+      --cap-secondary-fixed: #d1e4ff;
+      --cap-secondary-fixed-dim: #9ecaff;
+      --cap-on-secondary: #ffffff;
+      --cap-on-secondary-fixed: #001d36;
+      --cap-on-secondary-fixed-variant: #00497d;
+      --cap-tertiary: #6c3400;
+      --cap-tertiary-fixed: #ffdcc6;
+      --cap-tertiary-fixed-dim: #ffb784;
+      --cap-on-tertiary-fixed: #301400;
+      --cap-on-tertiary-fixed-variant: #713700;
+      --cap-surface: #fbf8ff;
+      --cap-surface-container-lowest: #ffffff;
+      --cap-surface-container-low: #f4f2fc;
+      --cap-surface-container: #efedf6;
+      --cap-surface-container-high: #e9e7f0;
+      --cap-surface-container-highest: #e3e1ea;
+      --cap-on-surface: #1a1b22;
+      --cap-on-surface-variant: #454652;
+      --cap-outline: #757684;
+      --cap-outline-variant: #c5c5d4;
+      font-family: 'Inter', sans-serif;
+      background-color: var(--cap-surface);
+      color: var(--cap-on-surface);
+    }
+
+    .cap-scope .cap-card-shadow {
+      box-shadow: 0 4px 20px -2px rgba(63, 81, 181, 0.08), 0 2px 8px -2px rgba(63, 81, 181, 0.04);
+    }
+
+    .cap-scope .cap-no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .cap-scope .cap-no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    @keyframes cap-shimmer {
+      0% {
+        transform: translateX(-100%);
+      }
+
+      100% {
+        transform: translateX(100%);
+      }
+    }
+
+    .cap-scope .cap-progress-shimmer::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+      animation: cap-shimmer 2.2s infinite;
+    }
+
+    /* Clases utilitarias scopeadas (para no depender de tokens globales) */
+    .cap-scope .cap-bg-primary {
+      background-color: var(--cap-primary);
+    }
+
+    .cap-scope .cap-bg-primary-container {
+      background-color: var(--cap-primary-container);
+    }
+
+    .cap-scope .cap-bg-primary-fixed {
+      background-color: var(--cap-primary-fixed);
+    }
+
+    .cap-scope .cap-bg-surface {
+      background-color: var(--cap-surface);
+    }
+
+    .cap-scope .cap-bg-surface-lowest {
+      background-color: var(--cap-surface-container-lowest);
+    }
+
+    .cap-scope .cap-bg-surface-low {
+      background-color: var(--cap-surface-container-low);
+    }
+
+    .cap-scope .cap-bg-surface-high {
+      background-color: var(--cap-surface-container-high);
+    }
+
+    .cap-scope .cap-bg-secondary {
+      background-color: var(--cap-secondary);
+    }
+
+    .cap-scope .cap-bg-secondary-container {
+      background-color: var(--cap-secondary-container);
+    }
+
+    .cap-scope .cap-bg-secondary-fixed {
+      background-color: var(--cap-secondary-fixed);
+    }
+
+    .cap-scope .cap-bg-tertiary-fixed {
+      background-color: var(--cap-tertiary-fixed);
+    }
+
+    .cap-scope .cap-text-primary {
+      color: var(--cap-primary);
+    }
+
+    .cap-scope .cap-text-on-surface {
+      color: var(--cap-on-surface);
+    }
+
+    .cap-scope .cap-text-on-surface-variant {
+      color: var(--cap-on-surface-variant);
+    }
+
+    .cap-scope .cap-text-outline {
+      color: var(--cap-outline);
+    }
+
+    .cap-scope .cap-border-outline-variant {
+      border-color: var(--cap-outline-variant);
+    }
+
+    .cap-scope .cap-border-primary {
+      border-color: var(--cap-primary);
+    }
+
+    .cap-scope .cap-border-primary-fixed {
+      border-color: var(--cap-primary-fixed);
+    }
+
+    .cap-scope .cap-border-secondary-fixed {
+      border-color: var(--cap-secondary-fixed);
+    }
   </style>
 </head>
 
-  <!-- BOTÓN FLOTANTE REC 2027 -->
-<a href="https://dgcidciencia.vercel.app/rec2027.html"
-   id="btnREC2027"
-   class="fixed bottom-24 right-4 z-[9998] group flex items-center gap-2 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white font-bold px-5 py-3 rounded-full shadow-2xl hover:shadow-indigo-500/50 transition-all duration-300 hover:scale-105 ring-4 ring-indigo-300/40 animate-pulse"
-   aria-label="Ir al evento REC 2027">
+<!-- BOTÓN FLOTANTE REC 2027 -->
+<a href="https://dgcidciencia.vercel.app/rec2027.html" id="btnREC2027"
+  class="fixed bottom-24 right-4 z-[9998] group flex items-center gap-2 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white font-bold px-5 py-3 rounded-full shadow-2xl hover:shadow-indigo-500/50 transition-all duration-300 hover:scale-105 ring-4 ring-indigo-300/40 animate-pulse"
+  aria-label="Ir al evento REC 2027">
   <span class="material-symbols-outlined text-xl">event</span>
   <span class="text-sm tracking-wide">REC 2027</span>
   <span class="material-symbols-outlined text-lg group-hover:translate-x-1 transition-transform">arrow_forward</span>
 </a>
 
-  
+
 <body class="bg-slate-50 min-h-screen pb-20">
 
   <!-- HEADER -->
@@ -76,27 +291,31 @@
         <p class="text-[10px] text-slate-500 uppercase tracking-widest">DG de Proyectos de Cooperación Internacional</p>
       </div>
     </div>
-    <button id="btnMenu" class="p-2 hover:bg-slate-100 rounded-full transition-all text-indigo-600 focus:ring-2 focus:ring-indigo-500">
+    <button id="btnMenu"
+      class="p-2 hover:bg-slate-100 rounded-full transition-all text-indigo-600 focus:ring-2 focus:ring-indigo-500">
       <span class="material-symbols-outlined">menu</span>
     </button>
   </header>
 
 
   <!-- MENÚ DESPLEGABLE (VERSIÓN DEFINITIVA) -->
-<div id="menuPanel" style="display:none" class="fixed top-[60px] right-4 bg-white rounded-xl shadow-xl border border-gray-200 z-[9999] w-56">
+  <div id="menuPanel" style="display:none"
+    class="fixed top-[60px] right-4 bg-white rounded-xl shadow-xl border border-gray-200 z-[9999] w-56">
     <div class="flex flex-col">
-      <button id="menuProyectosEntregados" class="w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-gray-100 transition-colors flex items-center gap-3 rounded-t-xl">
+      <button id="menuProyectosEntregados"
+        class="w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-gray-100 transition-colors flex items-center gap-3 rounded-t-xl">
         <span class="material-symbols-outlined text-indigo-500 text-base">check_circle</span>
         <span>Proyectos entregados</span>
       </button>
-      <button id="menuFichasTecnicas" class="w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-gray-100 transition-colors flex items-center gap-3 rounded-b-xl">
+      <button id="menuFichasTecnicas"
+        class="w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-gray-100 transition-colors flex items-center gap-3 rounded-b-xl">
         <span class="material-symbols-outlined text-indigo-500 text-base">description</span>
         <span>Fichas Técnicas</span>
       </button>
     </div>
   </div>
 
-  
+
 
   <!-- FILTROS -->
   <div id="filterSection" class="bg-surface px-4 pt-4 pb-2 sticky top-[65px] z-30">
@@ -104,21 +323,24 @@
       <div class="absolute inset-y-0 left-4 flex items-center pointer-events-none text-outline">
         <span class="material-symbols-outlined">search</span>
       </div>
-      <input id="searchInput" type="search" placeholder="Buscar por nombre del proyecto..." 
+      <input id="searchInput" type="search" placeholder="Buscar por nombre del proyecto..."
         class="w-full h-14 pl-14 pr-6 bg-surface-container-lowest border-none rounded-2xl diplomatic-shadow text-on-surface placeholder:text-outline focus:ring-2 focus:ring-secondary transition-all">
     </div>
-    
+
     <div class="flex gap-2 overflow-x-auto pb-2 no-scrollbar">
-      <select id="filterResponsible" class="bg-surface-container-lowest border-none rounded-xl px-4 py-2 text-sm font-medium outline-none focus:ring-2 focus:ring-secondary text-on-surface min-w-[100px] whitespace-nowrap">
+      <select id="filterResponsible"
+        class="bg-surface-container-lowest border-none rounded-xl px-4 py-2 text-sm font-medium outline-none focus:ring-2 focus:ring-secondary text-on-surface min-w-[100px] whitespace-nowrap">
         <option value="">Todos los sectores</option>
       </select>
-      <select id="filterStatus" class="bg-surface-container-lowest border-none rounded-xl px-4 py-2 text-sm font-medium outline-none focus:ring-2 focus:ring-secondary text-on-surface min-w-[100px] whitespace-nowrap">
+      <select id="filterStatus"
+        class="bg-surface-container-lowest border-none rounded-xl px-4 py-2 text-sm font-medium outline-none focus:ring-2 focus:ring-secondary text-on-surface min-w-[100px] whitespace-nowrap">
         <option value="">Estatus</option>
         <option value="Planeación">Planeación</option>
         <option value="Ejecución">Ejecución</option>
         <option value="Finalizado">Finalizado</option>
       </select>
-      <select id="filterState" class="bg-surface-container-lowest border-none rounded-xl px-4 py-2 text-sm font-medium outline-none focus:ring-2 focus:ring-secondary text-on-surface min-w-[100px] whitespace-nowrap">
+      <select id="filterState"
+        class="bg-surface-container-lowest border-none rounded-xl px-4 py-2 text-sm font-medium outline-none focus:ring-2 focus:ring-secondary text-on-surface min-w-[100px] whitespace-nowrap">
         <option value="">Estados</option>
       </select>
     </div>
@@ -126,10 +348,12 @@
     <!-- TAB SWITCHER: PROYECTOS / ACCIONES -->
     <div class="mt-4 flex justify-center">
       <div class="flex p-1.5 bg-surface-container-high rounded-2xl w-auto">
-        <button id="subtabProyectos" class="px-6 md:px-8 py-2.5 rounded-xl text-sm font-bold tracking-wide transition-all bg-surface-container-lowest text-secondary shadow-sm">
+        <button id="subtabProyectos"
+          class="px-6 md:px-8 py-2.5 rounded-xl text-sm font-bold tracking-wide transition-all bg-surface-container-lowest text-secondary shadow-sm">
           Proyectos
         </button>
-        <button id="subtabAcciones" class="px-6 md:px-8 py-2.5 rounded-xl text-sm font-bold tracking-wide transition-all text-on-surface-variant hover:bg-surface-container">
+        <button id="subtabAcciones"
+          class="px-6 md:px-8 py-2.5 rounded-xl text-sm font-bold tracking-wide transition-all text-on-surface-variant hover:bg-surface-container">
           Acciones
         </button>
       </div>
@@ -140,7 +364,8 @@
   <div id="statsSection" class="px-4 pt-4 max-w-2xl mx-auto">
     <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
       <!-- Total -->
-      <div class="md:col-span-1 bg-gradient-to-br from-indigo-50 to-indigo-100 p-3 rounded-xl shadow-sm border border-indigo-100">
+      <div
+        class="md:col-span-1 bg-gradient-to-br from-indigo-50 to-indigo-100 p-3 rounded-xl shadow-sm border border-indigo-100">
         <div class="flex items-center justify-between">
           <div class="p-1.5 bg-indigo-600 text-white rounded-lg">
             <span class="material-symbols-outlined text-sm">analytics</span>
@@ -157,7 +382,8 @@
       <div class="bg-white p-3 rounded-xl shadow-sm border border-emerald-100">
         <div class="flex items-center justify-between">
           <div class="p-1.5 bg-emerald-100 text-emerald-700 rounded-lg">
-            <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            <span class="material-symbols-outlined text-sm"
+              style="font-variation-settings: 'FILL' 1;">check_circle</span>
           </div>
           <span id="countEjecucion" class="font-bold text-2xl text-emerald-600">0</span>
         </div>
@@ -214,17 +440,124 @@
       </div>
       <div id="gestionContent" class="space-y-6">
         <div id="gestionTabs" class="flex gap-2 bg-surface-container-high rounded-xl p-1">
-          <button id="tabCapacitaciones" class="flex-1 py-2 text-xs font-bold uppercase tracking-wider rounded-lg bg-surface-container-lowest text-secondary shadow-sm">
+          <button id="tabCapacitaciones"
+            class="flex-1 py-2 text-xs font-bold uppercase tracking-wider rounded-lg bg-surface-container-lowest text-secondary shadow-sm">
             Capacitaciones
           </button>
-          <button id="tabInvestigacion" class="flex-1 py-2 text-xs font-bold uppercase tracking-wider rounded-lg text-on-surface-variant">
+          <button id="tabInvestigacion"
+            class="flex-1 py-2 text-xs font-bold uppercase tracking-wider rounded-lg text-on-surface-variant">
             Permisos de Investigación
           </button>
         </div>
-        <div id="gestionCapacitaciones" class="space-y-4">
-          <div class="text-xs tracking-widest text-outline uppercase font-bold">CAPACITACIONES</div>
-          <div id="capacitacionesList"></div>
+
+
+
+
+        <!-- SECCIÓN DEL CONTENIDO DE CAPACITACIONES-->
+        <div id="gestionCapacitaciones" class="space-y-4 cap-scope">
+          <!-- Header + Buscador + Chips -->
+          <section class="space-y-4 mb-6">
+            <div>
+              <div class="flex items-center gap-2 mb-1">
+                <span
+                  class="px-2.5 py-0.5 rounded-full cap-bg-primary-fixed cap-text-primary text-xs font-semibold">Concentrado</span>
+              </div>
+              <h1 class="text-2xl font-bold cap-text-on-surface tracking-tight">Capacitaciones</h1>
+              <p class="text-sm cap-text-on-surface-variant">Personas extranjeras capacitadas y capacitadores mexicanos</p>
+              <button id="btnDescargarExcelCap" type="button"
+                class="mt-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full cap-bg-primary-fixed hover:opacity-90 cap-text-primary text-xs font-semibold border cap-border-primary-fixed transition-colors active:scale-95">
+                <span class="material-symbols-outlined text-[16px]">download</span>
+                <span>Descargar Excel</span>
+              </button>
+            </div>
+
+            <!-- Buscador -->
+            <div class="relative">
+              <span
+                class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 cap-text-outline text-[20px]">search</span>
+              <input id="searchCapInput" type="text" placeholder="Buscar por curso, país o programa..."
+                class="w-full pl-11 pr-4 py-3 cap-bg-surface-lowest rounded-xl border cap-border-outline-variant text-sm cap-text-on-surface placeholder:opacity-60 focus:outline-none focus:ring-2 focus:ring-indigo-500/15 transition-all cap-card-shadow">
+            </div>
+
+            <!-- Chips de trimestre -->
+            <div id="filterChipsCap" class="flex items-center gap-2 overflow-x-auto cap-no-scrollbar pb-1"></div>
+          </section>
+
+          <!-- KPIs -->
+          <section class="space-y-3 mb-6">
+            <div class="grid grid-cols-2 gap-3">
+              <div
+                class="cap-bg-surface-lowest rounded-2xl p-4 border cap-border-outline-variant cap-card-shadow flex flex-col justify-between">
+                <div class="flex items-center justify-between mb-2">
+                  <span
+                    class="w-8 h-8 rounded-lg cap-bg-primary-fixed cap-text-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-[18px]">school</span>
+                  </span>
+                  <span class="cap-text-primary cap-bg-primary-fixed px-2 py-0.5 rounded-full text-xs font-semibold">4
+                    trim.</span>
+                </div>
+                <div>
+                  <p id="kpiCursos" class="text-2xl font-bold cap-text-on-surface leading-tight">0</p>
+                  <p class="text-sm cap-text-on-surface-variant mt-0.5">Cursos registrados</p>
+                </div>
+              </div>
+              <div
+                class="cap-bg-surface-lowest rounded-2xl p-4 border cap-border-outline-variant cap-card-shadow flex flex-col justify-between">
+                <div class="flex items-center justify-between mb-2">
+                  <span
+                    class="w-8 h-8 rounded-lg cap-bg-secondary-fixed cap-text-secondary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-[18px]">groups</span>
+                  </span>
+                  <span
+                    class="cap-text-secondary cap-bg-secondary-fixed px-2 py-0.5 rounded-full text-xs font-semibold">Total</span>
+                </div>
+                <div>
+                  <p id="kpiPersonas" class="text-2xl font-bold cap-text-on-surface leading-tight">0</p>
+                  <p class="text-sm cap-text-on-surface-variant mt-0.5">Personas capacitadas</p>
+                  <div
+                    class="mt-2 pt-2 border-t cap-border-outline-variant flex items-center justify-between text-[11px] font-medium cap-text-on-surface-variant">
+                    <span class="flex items-center gap-1"><span
+                        class="w-2 h-2 rounded-full cap-bg-primary-container"></span><span id="kpiMujeres">0</span>
+                      M</span>
+                    <span class="flex items-center gap-1"><span
+                        class="w-2 h-2 rounded-full cap-bg-secondary-container"></span><span id="kpiHombres">0</span>
+                      H</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Evolución por trimestre -->
+            <div class="cap-bg-surface-lowest rounded-2xl p-4 border cap-border-outline-variant cap-card-shadow">
+              <div class="flex items-center justify-between mb-3">
+                <h2 class="text-sm font-semibold cap-text-on-surface">Evolución por Trimestre</h2>
+                <span class="text-xs font-semibold cap-text-on-surface-variant">Personas</span>
+              </div>
+              <div id="evolucionTrimestres" class="space-y-2.5"></div>
+            </div>
+          </section>
+
+          <!-- Listado -->
+          <section class="space-y-3">
+            <div class="flex items-center justify-between">
+              <h2 class="text-lg font-semibold cap-text-on-surface">Programas y Cursos</h2>
+              <span id="courseCountCap" class="text-xs font-semibold cap-text-on-surface-variant">0 mostrados</span>
+            </div>
+            <div id="cursosListCap" class="space-y-5"></div>
+
+            <!-- Empty state -->
+            <div id="emptyStateCap"
+              class="hidden cap-bg-surface-lowest rounded-2xl p-8 text-center border cap-border-outline-variant cap-card-shadow">
+              <span class="material-symbols-outlined text-[36px] cap-text-outline mb-2">search_off</span>
+              <p class="text-sm font-semibold cap-text-on-surface">Sin resultados</p>
+              <p class="text-sm cap-text-on-surface-variant mt-1">No se encontraron capacitaciones con ese criterio.</p>
+            </div>
+          </section>
         </div>
+
+
+
+        <!-- SECCIÓN DEL CONTENIDO DE PERMISOS DE INVESTIGACIÓN-->
         <div id="gestionInvestigacion" class="hidden">
           <div class="text-xs tracking-widest text-outline uppercase font-bold">PERMISOS DE INVESTIGACIÓN</div>
           <div id="investigacionList"></div>
@@ -236,22 +569,28 @@
     <section id="reportsSection" class="hidden space-y-4">
       <h2 class="text-xl font-bold text-primary mb-4">Reportes y Datos</h2>
       <div class="grid grid-cols-1 gap-4">
-        <button id="btnExportPDF" class="flex items-center gap-4 bg-surface-container-lowest p-4 rounded-xl border border-surface-container shadow-sm hover:border-secondary/20 transition-colors">
-          <div class="w-12 h-12 bg-red-100 text-red-600 rounded-lg flex items-center justify-center text-xl"><i class="fas fa-file-pdf"></i></div>
+        <button id="btnExportPDF"
+          class="flex items-center gap-4 bg-surface-container-lowest p-4 rounded-xl border border-surface-container shadow-sm hover:border-secondary/20 transition-colors">
+          <div class="w-12 h-12 bg-red-100 text-red-600 rounded-lg flex items-center justify-center text-xl"><i
+              class="fas fa-file-pdf"></i></div>
           <div class="text-left">
             <div class="font-bold text-primary">Exportar PDF</div>
             <div class="text-xs text-outline">Genera un documento visual de los proyectos</div>
           </div>
         </button>
-        <button id="btnExportXLS" class="flex items-center gap-4 bg-surface-container-lowest p-4 rounded-xl border border-surface-container shadow-sm hover:border-secondary/20 transition-colors">
-          <div class="w-12 h-12 bg-green-100 text-green-600 rounded-lg flex items-center justify-center text-xl"><i class="fas fa-file-excel"></i></div>
+        <button id="btnExportXLS"
+          class="flex items-center gap-4 bg-surface-container-lowest p-4 rounded-xl border border-surface-container shadow-sm hover:border-secondary/20 transition-colors">
+          <div class="w-12 h-12 bg-green-100 text-green-600 rounded-lg flex items-center justify-center text-xl"><i
+              class="fas fa-file-excel"></i></div>
           <div class="text-left">
             <div class="font-bold text-primary">Exportar Excel</div>
             <div class="text-xs text-outline">Hoja de cálculo para análisis de datos</div>
           </div>
         </button>
-        <button id="btnImportJSON" class="flex items-center gap-4 bg-surface-container-lowest p-4 rounded-xl border border-surface-container shadow-sm hover:border-secondary/20 transition-colors">
-          <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center text-xl"><i class="fas fa-file-import"></i></div>
+        <button id="btnImportJSON"
+          class="flex items-center gap-4 bg-surface-container-lowest p-4 rounded-xl border border-surface-container shadow-sm hover:border-secondary/20 transition-colors">
+          <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center text-xl"><i
+              class="fas fa-file-import"></i></div>
           <div class="text-left">
             <div class="font-bold text-primary">Importar JSON</div>
             <div class="text-xs text-outline">Cargar respaldo de base de datos</div>
@@ -264,7 +603,8 @@
   <div id="printArea" class="hidden"></div>
 
   <!-- NAVEGACIÓN INFERIOR -->
-  <nav class="fixed bottom-0 w-full bg-white border-t flex justify-around items-center py-3 z-50 shadow-[0_-2px_10px_rgba(0,0,0,0.05)]">
+  <nav
+    class="fixed bottom-0 w-full bg-white border-t flex justify-around items-center py-3 z-50 shadow-[0_-2px_10px_rgba(0,0,0,0.05)]">
     <button id="tabProyectos" class="flex flex-col items-center gap-1 active-tab transition-colors px-4">
       <i class="fas fa-folder-open text-lg"></i>
       <span class="text-[10px] font-medium uppercase tracking-tighter">Proyectos</span>
@@ -285,4 +625,4 @@
 
   <script src="app.js"></script>
 </body>
-</htm>
+</html>
