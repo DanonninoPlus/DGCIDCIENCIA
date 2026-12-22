@@ -695,7 +695,7 @@ let capacitacionesData = null;
 
 // URLs
 const CAPACITACIONES_JSON_URL = "https://raw.githubusercontent.com/DanonninoPlus/DGCIDCIENCIA/main/capacitaciones.json";
-const CAPACITACIONES_EXCEL_URL = "https://raw.githubusercontent.com/DanonninoPlus/DGCIDCIENCIA/main/concentrado-cursos-cam-2027.xlsx";
+const CAPACITACIONES_EXCEL_URL = "https://raw.githubusercontent.com/DanonninoPlus/DGCIDCIENCIA/ti/concentrado-cursos-cam-2027.xlsx";
 
 // Utilidades de limpieza (por si el JSON no viene limpio)
 function limpiarTexto(str) {
