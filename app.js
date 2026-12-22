@@ -700,61 +700,335 @@ function populateStates() {
   });
 }
 
-/* ============================================================
-   🔵 8. GESTIÓN - CAPACITACIONES
-   ============================================================*/
-function renderCapacitaciones() {
-  const data = capacitaciones;
-  const contenedor = document.getElementById("capacitacionesList");
-  if (!contenedor) return;
-  contenedor.innerHTML = "";
+  /* ============================================================
+  🔵 8. GESTIÓN - CAPACITACIONES (NUEVO DISEÑO)
+  ============================================================ */
 
-  Object.entries(data).forEach(([pais, info]) => {
-    const card = document.createElement("div");
-    card.className = "bg-white rounded-xl shadow-sm p-4 mb-4";
-    card.innerHTML = `
-      <div class="flex justify-between items-center cursor-pointer pais-header">
-        <div>
-          <div class="font-semibold text-slate-700">${escapeHtml(pais)}</div>
-          <div class="text-sm text-slate-500">
-            Total de recepción de capacitaciones:
-            <span class="text-purple-600 font-semibold">${info.totalRecepcion || 0}</span>
-          </div>
-          <div class="text-sm text-slate-500">
-            Total de capacitaciones difundidas:
-            <span class="text-purple-600 font-semibold">${info.totalDifusion || 0}</span>
-          </div>
+// Cache del JSON de capacitaciones (nuevo formato)
+let capacitacionesData = null;
+
+// URLs
+const CAPACITACIONES_JSON_URL = "https://raw.githubusercontent.com/DanonninoPlus/DGCIDCIENCIA/main/capacitaciones.json";
+const CAPACITACIONES_EXCEL_URL = "https://raw.githubusercontent.com/DanonninoPlus/DGCIDCIENCIA/main/concentrado-cursos-cam-2027.xlsx";
+
+// Utilidades de limpieza (por si el JSON no viene limpio)
+function limpiarTexto(str) {
+  if (!str) return "";
+  return String(str)
+    .replace(/<br\s*\/?>/gi, " ")
+    .replace(/[""«»]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+// Cargar JSON de capacitaciones (nuevo formato)
+async function loadCapacitacionesNuevo() {
+  try {
+    const res = await fetch(CAPACITACIONES_JSON_URL);
+    if (!res.ok) throw new Error("No se pudo cargar capacitaciones.json");
+    const data = await res.json();
+    return data;
+  } catch (err) {
+    console.warn("Error cargando Capacitaciones:", err);
+    return null;
+  }
+}
+
+// Render principal
+async function renderCapacitaciones() {
+  const contenedor = document.getElementById("cursosListCap");
+  if (!contenedor) return;
+
+  // Cargar JSON si no está en cache
+  if (!capacitacionesData) {
+    capacitacionesData = await loadCapacitacionesNuevo();
+  }
+  if (!capacitacionesData || !capacitacionesData.cursos) {
+    contenedor.innerHTML = `<div class="p-8 text-center cap-text-outline">No hay datos de capacitaciones.</div>`;
+    return;
+  }
+
+  renderKPIsCapacitaciones();
+  renderEvolucionTrimestresCapacitaciones();
+  renderChipsTrimestreCapacitaciones();
+  renderCursosAgrupadosCapacitaciones();
+  attachEventosCapacitaciones();
+}
+
+// KPIs
+function renderKPIsCapacitaciones() {
+  const cursos = capacitacionesData.cursos || [];
+  const totalCursos = cursos.length;
+  const totalPersonas = cursos.reduce((s, c) => s + (Number(c.total_reportado_hoja) || 0), 0);
+  const totalMujeres = cursos.reduce((s, c) => s + (Number(c.mujeres) || 0), 0);
+  const totalHombres = cursos.reduce((s, c) => s + (Number(c.hombres) || 0), 0);
+
+  const elCursos = document.getElementById("kpiCursos");
+  const elPersonas = document.getElementById("kpiPersonas");
+  const elMujeres = document.getElementById("kpiMujeres");
+  const elHombres = document.getElementById("kpiHombres");
+
+  if (elCursos) elCursos.textContent = totalCursos;
+  if (elPersonas) elPersonas.textContent = totalPersonas;
+  if (elMujeres) elMujeres.textContent = totalMujeres;
+  if (elHombres) elHombres.textContent = totalHombres;
+}
+
+// Evolución por trimestre (barras horizontales)
+function renderEvolucionTrimestresCapacitaciones() {
+  const cont = document.getElementById("evolucionTrimestres");
+  if (!cont) return;
+  const resumen = capacitacionesData.resumen_por_trimestre || [];
+  if (!resumen.length) { cont.innerHTML = ""; return; }
+
+  const maxPersonas = Math.max(...resumen.map(r => Number(r.personas_capacitadas) || 0), 1);
+
+  cont.innerHTML = resumen.map(r => {
+    const pct = Math.round(((Number(r.personas_capacitadas) || 0) / maxPersonas) * 100);
+    const esUltimo = r.trimestre === resumen[resumen.length - 1].trimestre;
+    const colorBarra = esUltimo ? "cap-bg-secondary-container" : "cap-bg-primary-container";
+    const textClass = esUltimo ? "cap-text-primary font-bold" : "cap-text-on-surface";
+    return `
+      <div class="flex items-center gap-3">
+        <span class="w-7 text-xs font-semibold cap-text-on-surface-variant">T${r.trimestre}</span>
+        <div class="flex-1 h-2 cap-bg-surface-high rounded-full overflow-hidden">
+          <div class="h-full ${colorBarra} rounded-full ${esUltimo ? 'relative overflow-hidden cap-progress-shimmer' : ''}" style="width: ${pct}%"></div>
         </div>
-        <div class="material-symbols-outlined text-slate-400 transition-transform">expand_more</div>
-      </div>
-      <div class="capacitaciones hidden mt-3 bg-slate-50 rounded-xl p-3">
-        ${(info.capacitaciones || []).map(cap => `
-          <div class="flex items-center justify-between py-2 text-sm cursor-pointer text-slate-600 hover:text-purple-600"
-              onclick="abrirCapacitacion('${cap.id}')">
-            <span class="truncate">${escapeHtml(cap.titulo)}</span>
-            <span class="material-symbols-outlined text-slate-400 text-base">chevron_right</span>
-          </div>
-        `).join("")}
+        <span class="w-8 text-right text-xs font-semibold ${textClass}">${r.personas_capacitadas || 0}</span>
       </div>
     `;
-    contenedor.appendChild(card);
-  });
-  activarAcordeon();
+  }).join("");
 }
 
-function activarAcordeon() {
-  const headers = document.querySelectorAll(".pais-header");
-  headers.forEach(header => {
-    header.addEventListener("click", () => {
-      const contenido = header.parentElement.querySelector(".capacitaciones");
-      if (contenido) contenido.classList.toggle("hidden");
+// Chips de trimestre (dinámicos)
+function renderChipsTrimestreCapacitaciones() {
+  const cont = document.getElementById("filterChipsCap");
+  if (!cont) return;
+  const cursos = capacitacionesData.cursos || [];
+  const resumen = capacitacionesData.resumen_por_trimestre || [];
+
+  const total = cursos.length;
+  const chips = [
+    { value: "all", label: `Todos (${total})` },
+    ...resumen.map(r => ({
+      value: `T${r.trimestre}`,
+      label: `T${r.trimestre} (${r.cursos || 0})`
+    }))
+  ];
+
+  cont.innerHTML = chips.map((chip, idx) => {
+    const active = idx === 0;
+    return `
+      <button class="cap-filter-chip shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all active:scale-95
+        ${active
+          ? 'cap-bg-primary-container cap-text-on-primary shadow-sm'
+          : 'cap-bg-surface-lowest cap-text-on-surface-variant border cap-border-outline-variant hover:opacity-80'}"
+        data-filter="${chip.value}">
+        ${chip.label}
+      </button>
+    `;
+  }).join("");
+}
+
+// Agrupado por trimestre → país → tarjetas
+function renderCursosAgrupadosCapacitaciones() {
+  const cont = document.getElementById("cursosListCap");
+  if (!cont) return;
+  const cursos = capacitacionesData.cursos || [];
+  if (!cursos.length) {
+    cont.innerHTML = "";
+    return;
+  }
+
+  // Agrupar
+  const porTrimestre = {};
+  cursos.forEach(c => {
+    const t = c.trimestre || 0;
+    if (!porTrimestre[t]) porTrimestre[t] = {};
+    const pais = limpiarTexto(c.pais_contraparte) || "Sin país";
+    if (!porTrimestre[t][pais]) porTrimestre[t][pais] = [];
+    porTrimestre[t][pais].push(c);
+  });
+
+  const trimestres = Object.keys(porTrimestre).map(Number).sort((a, b) => a - b);
+
+  cont.innerHTML = trimestres.map(t => {
+    const paises = porTrimestre[t];
+    const totalCursosT = Object.values(paises).reduce((s, arr) => s + arr.length, 0);
+    const resumenT = (capacitacionesData.resumen_por_trimestre || []).find(r => r.trimestre === t);
+    const totalPersonasT = resumenT ? resumenT.personas_capacitadas : 0;
+
+    const esUltimo = t === trimestres[trimestres.length - 1];
+    const colorPunto = esUltimo ? "cap-bg-secondary-container" : "cap-bg-primary-container";
+    const colorBadge = esUltimo ? "cap-bg-secondary-fixed cap-text-secondary" : "cap-bg-primary-fixed cap-text-primary";
+    const borderLeft = esUltimo ? "cap-border-secondary-fixed" : "cap-border-primary-fixed";
+
+    const paisesHtml = Object.keys(paises).sort().map(pais => {
+      const arr = paises[pais];
+      const cardsHtml = arr.map(c => renderCursoCardCapacitacion(c)).join("");
+      return `
+        <div class="space-y-2.5">
+          <div class="flex items-center justify-between px-2 py-1 rounded-lg cap-bg-surface-low">
+            <span class="text-xs font-semibold cap-text-on-surface">${escapeHtml(pais)}</span>
+            <span class="px-2 py-0.5 rounded-full cap-bg-secondary-fixed cap-text-secondary text-[11px] font-medium">${arr.length} curso${arr.length !== 1 ? 's' : ''}</span>
+          </div>
+          ${cardsHtml}
+        </div>
+      `;
+    }).join("");
+
+    return `
+      <div class="space-y-3" data-quarter-group="T${t}">
+        <div class="flex items-center justify-between px-1 pt-1">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full ${colorPunto}"></span>
+            <h3 class="text-sm font-bold cap-text-on-surface">Trimestre ${t}</h3>
+          </div>
+          <span class="px-2.5 py-0.5 rounded-full ${colorBadge} text-xs font-semibold">${totalCursosT} cursos · ${totalPersonasT} personas</span>
+        </div>
+        <div class="space-y-4 pl-2 border-l-2 ${borderLeft}">
+          ${paisesHtml}
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  // Contador
+  actualizarContadorCapacitaciones();
+}
+
+// Tarjeta de curso
+function renderCursoCardCapacitacion(c) {
+  const pais = limpiarTexto(c.pais_contraparte) || "Sin país";
+  const programa = limpiarTexto(c.programa) || "Programa";
+  const titulo = limpiarTexto(c.nombre_proyecto) || "Sin nombre de proyecto";
+  const total = Number(c.total_reportado_hoja) || 0;
+  const mujeres = Number(c.mujeres) || 0;
+  const hombres = Number(c.hombres) || 0;
+  const estados = Array.isArray(c.entidades_federativas) ? c.entidades_federativas.filter(Boolean) : [];
+  const trimestre = c.trimestre || 0;
+
+  const searchText = [
+    pais, programa, titulo, `T${trimestre}`, ...estados
+  ].join(" ").toLowerCase();
+
+  const chipsEstados = estados.length
+    ? `<div class="flex flex-wrap gap-1.5 pt-1">${estados.map(e => `<span class="px-2.5 py-0.5 rounded-full cap-bg-surface-low cap-text-on-surface-variant text-[11px] font-medium">${escapeHtml(limpiarTexto(e))}</span>`).join("")}</div>`
+    : "";
+
+  return `
+    <article class="cap-course-card cap-bg-surface-lowest rounded-2xl p-4 border cap-border-outline-variant cap-card-shadow space-y-3"
+      data-quarter="T${trimestre}"
+      data-search="${escapeHtml(searchText)}">
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="px-2.5 py-0.5 rounded-full cap-bg-primary-fixed cap-text-primary text-xs font-semibold">T${trimestre}</span>
+          <span class="px-2.5 py-0.5 rounded-full cap-bg-secondary-fixed cap-text-secondary text-xs font-semibold">${escapeHtml(pais)} · ${escapeHtml(programa)}</span>
+        </div>
+        <span class="px-2 py-0.5 rounded-md cap-bg-surface-high cap-text-on-surface-variant text-xs font-semibold">DTE</span>
+      </div>
+      <h3 class="text-sm font-semibold cap-text-on-surface leading-snug">${escapeHtml(titulo)}</h3>
+      <div class="flex items-center gap-4 text-sm cap-text-on-surface-variant">
+        <span class="flex items-center gap-1.5 font-medium cap-text-on-surface">
+          <span class="material-symbols-outlined text-[16px] cap-text-primary">groups</span>
+          ${total} persona${total !== 1 ? 's' : ''}
+        </span>
+        <span class="text-xs cap-text-on-surface-variant">(${mujeres} M, ${hombres} H)</span>
+      </div>
+      ${chipsEstados}
+    </article>
+  `;
+}
+
+// Eventos: búsqueda + chips + botón Excel
+function attachEventosCapacitaciones() {
+  const searchInput = document.getElementById("searchCapInput");
+  const chips = document.querySelectorAll(".cap-filter-chip");
+  const btnExcel = document.getElementById("btnDescargarExcelCap");
+
+  if (searchInput) {
+    searchInput.addEventListener("input", filtrarCapacitaciones);
+  }
+
+  chips.forEach(chip => {
+    chip.addEventListener("click", () => {
+      chips.forEach(c => {
+        c.classList.remove("cap-bg-primary-container", "cap-text-on-primary", "shadow-sm");
+        c.classList.add("cap-bg-surface-lowest", "cap-text-on-surface-variant", "border", "cap-border-outline-variant");
+      });
+      chip.classList.remove("cap-bg-surface-lowest", "cap-text-on-surface-variant", "border", "cap-border-outline-variant");
+      chip.classList.add("cap-bg-primary-container", "cap-text-on-primary", "shadow-sm");
+      filtrarCapacitaciones();
     });
   });
+
+  if (btnExcel) {
+    btnExcel.addEventListener("click", () => {
+      // Descarga el Excel ORIGINAL (el área es responsable de lo que reporta)
+      window.open(CAPACITACIONES_EXCEL_URL, "_blank");
+    });
+  }
 }
 
-function abrirCapacitacion(id) {
-  window.location.href = `capacitacion.html?id=${id}`;
+// Filtro por búsqueda + trimestre activo
+function filtrarCapacitaciones() {
+  const searchInput = document.getElementById("searchCapInput");
+  const query = searchInput ? searchInput.value.toLowerCase().trim() : "";
+  const chipActivo = document.querySelector(".cap-filter-chip.cap-bg-primary-container");
+  const trimestreActivo = chipActivo ? chipActivo.getAttribute("data-filter") : "all";
+
+  const cards = document.querySelectorAll(".cap-course-card");
+  let visibles = 0;
+
+  cards.forEach(card => {
+    const quarter = card.getAttribute("data-quarter");
+    const searchText = (card.getAttribute("data-search") || "").toLowerCase();
+        const matchQuarter = trimestreActivo === "all" || quarter === trimestreActivo;
+    const matchSearch = !query || searchText.includes(query);
+
+    if (matchQuarter && matchSearch) {
+      card.classList.remove("hidden");
+      visibles++;
+    } else {
+      card.classList.add("hidden");
+    }
+  });
+
+  // Ocultar grupos de trimestre vacíos
+  document.querySelectorAll("[data-quarter-group]").forEach(group => {
+    const cardsVisibles = group.querySelectorAll(".cap-course-card:not(.hidden)").length;
+    if (cardsVisibles === 0) {
+      group.classList.add("hidden");
+    } else {
+      group.classList.remove("hidden");
+    }
+  });
+
+  actualizarContadorCapacitaciones(visibles);
 }
+
+// Actualizar contador "X mostrados"
+function actualizarContadorCapacitaciones(visibles) {
+  const el = document.getElementById("courseCountCap");
+  const emptyState = document.getElementById("emptyStateCap");
+  if (!el) return;
+
+  const count = (typeof visibles === "number")
+    ? visibles
+    : document.querySelectorAll(".cap-course-card:not(.hidden)").length;
+
+  el.textContent = `${count} ${count === 1 ? 'mostrado' : 'mostrados'}`;
+
+  if (emptyState) {
+    if (count === 0) emptyState.classList.remove("hidden");
+    else emptyState.classList.add("hidden");
+  }
+}
+
+/* ============================================================
+   🔵 9. GESTIÓN - PERMISOS DE INVESTIGACIÓN
+   ============================================================*/
+   
 
 /* ============================================================
    🔵 9. GESTIÓN - PERMISOS DE INVESTIGACIÓN
@@ -1206,3 +1480,4 @@ function renderActionCard(a) {
 
 // Iniciar la aplicación
 init();
+
