@@ -1028,11 +1028,8 @@ function actualizarContadorCapacitaciones(visibles) {
 /* ============================================================
    🔵 9. GESTIÓN - PERMISOS DE INVESTIGACIÓN
    ============================================================*/
-   
 
-/* ============================================================
-   🔵 9. GESTIÓN - PERMISOS DE INVESTIGACIÓN
-   ============================================================*/
+
 function renderInvestigacion() {
   const gestionInvestigacion = document.getElementById("gestionInvestigacion");
   if (!gestionInvestigacion) return;
