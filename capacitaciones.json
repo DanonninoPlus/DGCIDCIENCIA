@@ -1713,6 +1713,27 @@
       "personas_discapacidad": 0,
       "direccion_general": "DTE",
       "comentarios": null
+    },
+    {
+      "id": 84,
+      "trimestre": 1,
+      "region": "Asia-Pacífico",
+      "pais_contraparte": "Japón",
+      "programa": "Programa de Cooperación para la formación de Recursos Humanos en la Asociación estratégica y Global México-Japón",
+      "nombre_proyecto": "Nichiboku edición 53",
+      "personas_capacitadas": 16,
+      "expertos_extranjeros": 16,
+      "expertos_mexicanos": 0,
+      "total_reportado_hoja": 16,
+      "total_calculado_g_h_i": 16,
+      "mujeres": 10,
+      "hombres": 6,
+      "entidades_federativas": ["CDMX", "Durango", "Morelos"],
+      "institucion": null,
+      "personas_indigenas": 0,
+      "personas_discapacidad": 0,
+      "direccion_general": "DTE",
+      "comentarios": null
     }
   ]
 }
